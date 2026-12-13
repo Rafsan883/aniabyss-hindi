@@ -1,0 +1,5499 @@
+{
+  "scrapedAt": "2026-12-12T15:58:37.257Z",
+  "total": 305,
+  "source": "aniabyss",
+  "language": "hindi",
+  "categoryUrl": "https://aniabyss.xyz/category/hindi-dubbed",
+  "items": [
+    {
+      "anilistId": 171627,
+      "slug": "chainsaw-man-the-movie-reze-arc",
+      "title": {
+        "english": "Chainsaw Man – The Movie: Reze Arc",
+        "romaji": "Chainsaw Man: Reze-hen",
+        "native": null,
+        "userPreferred": "Chainsaw Man – The Movie: Reze Arc"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "MOVIE",
+      "episodes": 1,
+      "status": "FINISHED",
+      "averageScore": 90,
+      "coverImage": "https://image.tmdb.org/t/p/w342/pHyxb2RV5wLlboAwm9ZJ9qTVEDw.jpg",
+      "url": "https://aniabyss.xyz/anime/chainsaw-man-the-movie-reze-arc"
+    },
+    {
+      "anilistId": 189046,
+      "slug": "rezero-starting-life-in-another-world-season-4",
+      "title": {
+        "english": "Re:ZERO -Starting Life in Another World- Season 4",
+        "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
+        "native": null,
+        "userPreferred": "Re:ZERO -Starting Life in Another World- Season 4"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 19,
+      "status": "FINISHED",
+      "averageScore": 90,
+      "coverImage": "https://image.tmdb.org/t/p/w342/oHqYrPAsIiTD5m4DuxumV4er8BU.jpg",
+      "url": "https://aniabyss.xyz/anime/rezero-starting-life-in-another-world-season-4"
+    },
+    {
+      "anilistId": 161645,
+      "slug": "the-apothecary-diaries",
+      "title": {
+        "english": "The Apothecary Diaries",
+        "romaji": "Kusuriya no Hitorigoto",
+        "native": null,
+        "userPreferred": "The Apothecary Diaries"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 88,
+      "coverImage": "https://image.tmdb.org/t/p/w342/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+      "url": "https://aniabyss.xyz/anime/the-apothecary-diaries"
+    },
+    {
+      "anilistId": 176301,
+      "slug": "the-apothecary-diaries-season-2",
+      "title": {
+        "english": "The Apothecary Diaries Season 2",
+        "romaji": "Kusuriya no Hitorigoto 2nd Season",
+        "native": null,
+        "userPreferred": "The Apothecary Diaries Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 88,
+      "coverImage": "https://image.tmdb.org/t/p/w342/p6biowIL0kGP3ZlJqDoKvOYcidU.jpg",
+      "url": "https://aniabyss.xyz/anime/the-apothecary-diaries-season-2"
+    },
+    {
+      "anilistId": 21,
+      "slug": "one-piece",
+      "title": {
+        "english": "ONE PIECE",
+        "romaji": "ONE PIECE",
+        "native": "ONE PIECE",
+        "userPreferred": "ONE PIECE"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 87,
+      "coverImage": "https://image.tmdb.org/t/p/w342/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
+      "url": "https://aniabyss.xyz/anime/one-piece"
+    },
+    {
+      "anilistId": 21698,
+      "slug": "haikyu-3rd-season",
+      "title": {
+        "english": "HAIKYU!! 3rd Season",
+        "romaji": "Haikyuu!!: Karasuno Koukou VS Shiratorizawa Gakuen Koukou",
+        "native": null,
+        "userPreferred": "HAIKYU!! 3rd Season"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 10,
+      "status": "FINISHED",
+      "averageScore": 87,
+      "coverImage": "https://image.tmdb.org/t/p/w342/deFGQIm9cKYGr2xt136RUnA9sb5.jpg",
+      "url": "https://aniabyss.xyz/anime/haikyu-3rd-season"
+    },
+    {
+      "anilistId": 101338,
+      "slug": "mob-psycho-100-ii",
+      "title": {
+        "english": "Mob Psycho 100 II",
+        "romaji": "Mob Psycho 100 II",
+        "native": null,
+        "userPreferred": "Mob Psycho 100 II"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 87,
+      "coverImage": "https://image.tmdb.org/t/p/w342/ad33GrqmChMIoKgLzhY6b32mASZ.jpg",
+      "url": "https://aniabyss.xyz/anime/mob-psycho-100-ii"
+    },
+    {
+      "anilistId": 110277,
+      "slug": "attack-on-titan-final-season",
+      "title": {
+        "english": "Attack on Titan Final Season",
+        "romaji": "Shingeki no Kyojin: The Final Season",
+        "native": null,
+        "userPreferred": "Attack on Titan Final Season"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 16,
+      "status": "FINISHED",
+      "averageScore": 87,
+      "coverImage": "https://image.tmdb.org/t/p/w342/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
+      "url": "https://aniabyss.xyz/anime/attack-on-titan-final-season"
+    },
+    {
+      "anilistId": 140439,
+      "slug": "mob-psycho-100-iii",
+      "title": {
+        "english": "Mob Psycho 100 III",
+        "romaji": "Mob Psycho 100 III",
+        "native": null,
+        "userPreferred": "Mob Psycho 100 III"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 87,
+      "coverImage": "https://image.tmdb.org/t/p/w342/2XjkY0iN7KA2saPKp6hfzaivxi9.jpg",
+      "url": "https://aniabyss.xyz/anime/mob-psycho-100-iii"
+    },
+    {
+      "anilistId": 199,
+      "slug": "spirited-away",
+      "title": {
+        "english": "Spirited Away",
+        "romaji": "Sen to Chihiro no Kamikakushi",
+        "native": null,
+        "userPreferred": "Spirited Away"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "MOVIE",
+      "episodes": 1,
+      "status": "FINISHED",
+      "averageScore": 86,
+      "coverImage": "https://image.tmdb.org/t/p/w342/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+      "url": "https://aniabyss.xyz/anime/spirited-away"
+    },
+    {
+      "anilistId": 20992,
+      "slug": "haikyu-2nd-season",
+      "title": {
+        "english": "HAIKYU!! 2nd Season",
+        "romaji": "Haikyuu!! 2nd Season",
+        "native": null,
+        "userPreferred": "HAIKYU!! 2nd Season"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 25,
+      "status": "FINISHED",
+      "averageScore": 86,
+      "coverImage": "https://image.tmdb.org/t/p/w342/3TUUTiiuvjKg8BcnrGbuuj2Ov5L.jpg",
+      "url": "https://aniabyss.xyz/anime/haikyu-2nd-season"
+    },
+    {
+      "anilistId": 99147,
+      "slug": "attack-on-titan-season-3",
+      "title": {
+        "english": "Attack on Titan Season 3",
+        "romaji": "Shingeki no Kyojin Season 3",
+        "native": null,
+        "userPreferred": "Attack on Titan Season 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 86,
+      "coverImage": "https://image.tmdb.org/t/p/w342/tLkdCvfmTOvxirrpSaaOBJD7qsU.jpg",
+      "url": "https://aniabyss.xyz/anime/attack-on-titan-season-3"
+    },
+    {
+      "anilistId": 145064,
+      "slug": "jujutsu-kaisen-season-2",
+      "title": {
+        "english": "JUJUTSU KAISEN Season 2",
+        "romaji": "Jujutsu Kaisen 2nd Season",
+        "native": null,
+        "userPreferred": "JUJUTSU KAISEN Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 23,
+      "status": "FINISHED",
+      "averageScore": 86,
+      "coverImage": "https://image.tmdb.org/t/p/w342/3yFHMtdhriig4sm1w8oMQfA2gFN.jpg",
+      "url": "https://aniabyss.xyz/anime/jujutsu-kaisen-season-2"
+    },
+    {
+      "anilistId": 172463,
+      "slug": "jujutsu-kaisen-season-3-the-culling-game-part-1",
+      "title": {
+        "english": "JUJUTSU KAISEN Season 3: The Culling Game Part 1",
+        "romaji": "Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen",
+        "native": null,
+        "userPreferred": "JUJUTSU KAISEN Season 3: The Culling Game Part 1"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 86,
+      "coverImage": "https://image.tmdb.org/t/p/w342/6qQzMJG27XOJsyAEEIisoJB45j2.jpg",
+      "url": "https://aniabyss.xyz/anime/jujutsu-kaisen-season-3-the-culling-game-part-1"
+    },
+    {
+      "anilistId": 174788,
+      "slug": "look-back",
+      "title": {
+        "english": "LOOK BACK",
+        "romaji": "Look Back",
+        "native": null,
+        "userPreferred": "LOOK BACK"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "MOVIE",
+      "episodes": 1,
+      "status": "FINISHED",
+      "averageScore": 86,
+      "coverImage": "https://image.tmdb.org/t/p/w342/4f2EcNkp1Mvp9wE5w7HKxcmACWg.jpg",
+      "url": "https://aniabyss.xyz/anime/look-back"
+    },
+    {
+      "anilistId": 178789,
+      "slug": "mushoku-tensei-jobless-reincarnation-season-3",
+      "title": {
+        "english": "Mushoku Tensei: Jobless Reincarnation Season 3",
+        "romaji": "Mushoku Tensei III: Isekai Ittara Honki Dasu",
+        "native": null,
+        "userPreferred": "Mushoku Tensei: Jobless Reincarnation Season 3"
+      },
+      "dubType": "Dual Audio, Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 14,
+      "status": "FINISHED",
+      "averageScore": 86,
+      "coverImage": "https://image.tmdb.org/t/p/w342/bGgsTS5Ge6hdHmHd5u16WsVUPQ7.jpg",
+      "url": "https://aniabyss.xyz/anime/mushoku-tensei-jobless-reincarnation-season-3"
+    },
+    {
+      "anilistId": 185407,
+      "slug": "takopis-original-sin",
+      "title": {
+        "english": "Takopi's Original Sin",
+        "romaji": "Takopii no Genzai",
+        "native": "タコピーの原罪",
+        "userPreferred": "Takopi's Original Sin"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "ONA",
+      "episodes": 6,
+      "status": "FINISHED",
+      "averageScore": 86,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185407-7uzY4fA3hokP.jpg",
+      "url": "https://aniabyss.xyz/anime/takopis-original-sin"
+    },
+    {
+      "anilistId": 195516,
+      "slug": "the-apothecary-diaries-season-3",
+      "title": {
+        "english": "The Apothecary Diaries Season 3",
+        "romaji": "Kusuriya no Hitorigoto 3rd Season",
+        "native": null,
+        "userPreferred": "The Apothecary Diaries Season 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 85,
+      "coverImage": "https://image.tmdb.org/t/p/w342/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+      "url": "https://aniabyss.xyz/anime/the-apothecary-diaries-season-3"
+    },
+    {
+      "anilistId": 918,
+      "slug": "gintama",
+      "title": {
+        "english": "Gintama",
+        "romaji": "Gintama",
+        "native": null,
+        "userPreferred": "Gintama"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 201,
+      "status": "FINISHED",
+      "averageScore": 85,
+      "coverImage": "https://image.tmdb.org/t/p/w342/f7vK8pzZIqhyA8sYmBpWmp9Ae7.jpg",
+      "url": "https://aniabyss.xyz/anime/gintama"
+    },
+    {
+      "anilistId": 16498,
+      "slug": "attack-on-titan",
+      "title": {
+        "english": "Attack on Titan",
+        "romaji": "Shingeki no Kyojin",
+        "native": null,
+        "userPreferred": "Attack on Titan"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 25,
+      "status": "FINISHED",
+      "averageScore": 85,
+      "coverImage": "https://image.tmdb.org/t/p/w342/gC78bsXhdU2PwT3FkLcn8R5YcHb.jpg",
+      "url": "https://aniabyss.xyz/anime/attack-on-titan"
+    },
+    {
+      "anilistId": 20958,
+      "slug": "attack-on-titan-season-2",
+      "title": {
+        "english": "Attack on Titan Season 2",
+        "romaji": "Shingeki no Kyojin Season 2",
+        "native": null,
+        "userPreferred": "Attack on Titan Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 85,
+      "coverImage": "https://image.tmdb.org/t/p/w342/2fhK0wbFixskgRyuq6YvaMn75et.jpg",
+      "url": "https://aniabyss.xyz/anime/attack-on-titan-season-2"
+    },
+    {
+      "anilistId": 21519,
+      "slug": "your-name",
+      "title": {
+        "english": "Your Name.",
+        "romaji": "Kimi no Na wa.",
+        "native": null,
+        "userPreferred": "Your Name."
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "MOVIE",
+      "episodes": 1,
+      "status": "FINISHED",
+      "averageScore": 85,
+      "coverImage": "https://image.tmdb.org/t/p/w342/vfJFJPepRKapMd5G2ro7klIRysq.jpg",
+      "url": "https://aniabyss.xyz/anime/your-name"
+    },
+    {
+      "anilistId": 102883,
+      "slug": "jojos-bizarre-adventure-season-4",
+      "title": {
+        "english": "JoJo's Bizarre Adventure: Season 4",
+        "romaji": "JoJo no Kimyou na Bouken: Ougon no Kaze",
+        "native": null,
+        "userPreferred": "JoJo's Bizarre Adventure: Season 4"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 39,
+      "status": "FINISHED",
+      "averageScore": 85,
+      "coverImage": "https://image.tmdb.org/t/p/w342/cMFg7X0gSJjWajuj9DNL4UaUmcP.jpg",
+      "url": "https://aniabyss.xyz/anime/jojos-bizarre-adventure-season-4"
+    },
+    {
+      "anilistId": 137667,
+      "slug": "lord-of-mysteries",
+      "title": {
+        "english": "Lord of Mysteries",
+        "romaji": "Guimi Zhi Zhu: Xiaochou Pian",
+        "native": null,
+        "userPreferred": "Lord of Mysteries"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 85,
+      "coverImage": "https://image.tmdb.org/t/p/w342/c8fHePq3yTn3WvZd4hupkHwsjm5.jpg",
+      "url": "https://aniabyss.xyz/anime/lord-of-mysteries"
+    },
+    {
+      "anilistId": 153518,
+      "slug": "delicious-in-dungeon",
+      "title": {
+        "english": "Delicious in Dungeon",
+        "romaji": "Dungeon Meshi",
+        "native": null,
+        "userPreferred": "Delicious in Dungeon"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 85,
+      "coverImage": "https://image.tmdb.org/t/p/w342/9t3DYdGxK3i4WRzKvIZwJd4kBnr.jpg",
+      "url": "https://aniabyss.xyz/anime/delicious-in-dungeon"
+    },
+    {
+      "anilistId": 156092,
+      "slug": "to-be-hero-x",
+      "title": {
+        "english": "To Be Hero X",
+        "romaji": "Tu Bian Yingxiong X",
+        "native": null,
+        "userPreferred": "To Be Hero X"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "ONA",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 85,
+      "coverImage": "https://image.tmdb.org/t/p/w342/7ynNG9lYS9HIR8cYMgawO19VPkg.jpg",
+      "url": "https://aniabyss.xyz/anime/to-be-hero-x"
+    },
+    {
+      "anilistId": 189117,
+      "slug": "dr-stone-science-future-cour-2",
+      "title": {
+        "english": "Dr. STONE SCIENCE FUTURE Cour 2",
+        "romaji": "Dr. STONE: SCIENCE FUTURE Part 2",
+        "native": null,
+        "userPreferred": "Dr. STONE SCIENCE FUTURE Cour 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 85,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189117-TLtCXYT7JPoL.jpg",
+      "url": "https://aniabyss.xyz/anime/dr-stone-science-future-cour-2"
+    },
+    {
+      "anilistId": 210482,
+      "slug": "steel-ball-run-jojos-bizarre-adventure-2nd-3rd-stage",
+      "title": {
+        "english": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE",
+        "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
+        "native": null,
+        "userPreferred": "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "ONA",
+      "episodes": 11,
+      "status": "RELEASING",
+      "averageScore": 85,
+      "coverImage": "https://image.tmdb.org/t/p/w342/1HXdeK67pYSAukeZDhS3GJU8nIC.jpg",
+      "url": "https://aniabyss.xyz/anime/steel-ball-run-jojos-bizarre-adventure-2nd-3rd-stage"
+    },
+    {
+      "anilistId": 1535,
+      "slug": "death-note",
+      "title": {
+        "english": "Death Note",
+        "romaji": "DEATH NOTE",
+        "native": null,
+        "userPreferred": "Death Note"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 37,
+      "status": "FINISHED",
+      "averageScore": 84,
+      "coverImage": "https://image.tmdb.org/t/p/w342/tCZFfYTIwrR7n94J6G14Y4hAFU6.jpg",
+      "url": "https://aniabyss.xyz/anime/death-note"
+    },
+    {
+      "anilistId": 21450,
+      "slug": "jojos-bizarre-adventure-diamond-is-unbreakable",
+      "title": {
+        "english": "JoJo's Bizarre Adventure: Diamond is Unbreakable",
+        "romaji": "JoJo no Kimyou na Bouken: Diamond wa Kudakenai",
+        "native": null,
+        "userPreferred": "JoJo's Bizarre Adventure: Diamond is Unbreakable"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 39,
+      "status": "FINISHED",
+      "averageScore": 84,
+      "coverImage": "https://image.tmdb.org/t/p/w342/wDd7tkGUJlnyHm7FXAV7E0jhwKo.jpg",
+      "url": "https://aniabyss.xyz/anime/jojos-bizarre-adventure-diamond-is-unbreakable"
+    },
+    {
+      "anilistId": 21507,
+      "slug": "mob-psycho-100",
+      "title": {
+        "english": "Mob Psycho 100",
+        "romaji": "Mob Psycho 100",
+        "native": null,
+        "userPreferred": "Mob Psycho 100"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 84,
+      "coverImage": "https://image.tmdb.org/t/p/w342/vR7hwaGQ0ySRoq1WobiNRaPs4WO.jpg",
+      "url": "https://aniabyss.xyz/anime/mob-psycho-100"
+    },
+    {
+      "anilistId": 113415,
+      "slug": "jujutsu-kaisen",
+      "title": {
+        "english": "JUJUTSU KAISEN",
+        "romaji": "Jujutsu Kaisen",
+        "native": null,
+        "userPreferred": "JUJUTSU KAISEN"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 84,
+      "coverImage": "https://image.tmdb.org/t/p/w342/fHpKWq9ayzSk8nSwqRuaAUemRKh.jpg",
+      "url": "https://aniabyss.xyz/anime/jujutsu-kaisen"
+    },
+    {
+      "anilistId": 163134,
+      "slug": "rezero-starting-life-in-another-world-season-3",
+      "title": {
+        "english": "Re:ZERO -Starting Life in Another World- Season 3",
+        "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season",
+        "native": null,
+        "userPreferred": "Re:ZERO -Starting Life in Another World- Season 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 16,
+      "status": "FINISHED",
+      "averageScore": 84,
+      "coverImage": "https://image.tmdb.org/t/p/w342/h25yvdgBVXnE3J3HeQpnfEKRz9O.jpg",
+      "url": "https://aniabyss.xyz/anime/rezero-starting-life-in-another-world-season-3"
+    },
+    {
+      "anilistId": 176496,
+      "slug": "solo-leveling-season-2-arise-from-the-shadow",
+      "title": {
+        "english": "Solo Leveling Season 2 -Arise from the Shadow-",
+        "romaji": "Ore dake Level Up na Ken: Season 2 - Arise from the Shadow",
+        "native": null,
+        "userPreferred": "Solo Leveling Season 2 -Arise from the Shadow-"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 84,
+      "coverImage": "https://image.tmdb.org/t/p/w342/rsOApVLbIQEcNkqSlOxNPyg3FyI.jpg",
+      "url": "https://aniabyss.xyz/anime/solo-leveling-season-2-arise-from-the-shadow"
+    },
+    {
+      "anilistId": 182309,
+      "slug": "grand-blue-dreaming-season-2",
+      "title": {
+        "english": "Grand Blue Dreaming Season 2",
+        "romaji": "Grand Blue Season 2",
+        "native": null,
+        "userPreferred": "Grand Blue Dreaming Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 84,
+      "coverImage": "https://image.tmdb.org/t/p/w342/eRfGJ9hiy2KRt1oPr7o4wlO3LHE.jpg",
+      "url": "https://aniabyss.xyz/anime/grand-blue-dreaming-season-2"
+    },
+    {
+      "anilistId": 20464,
+      "slug": "haikyu",
+      "title": {
+        "english": "HAIKYU!!",
+        "romaji": "Haikyuu!!",
+        "native": null,
+        "userPreferred": "HAIKYU!!"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 25,
+      "status": "FINISHED",
+      "averageScore": 83,
+      "coverImage": "https://image.tmdb.org/t/p/w342/8WEr48swcqe89Zsy5sdrGCASlIg.jpg",
+      "url": "https://aniabyss.xyz/anime/haikyu"
+    },
+    {
+      "anilistId": 21170,
+      "slug": "assassination-classroom-second-season",
+      "title": {
+        "english": "Assassination Classroom Second Season",
+        "romaji": "Ansatsu Kyoushitsu 2nd Season",
+        "native": null,
+        "userPreferred": "Assassination Classroom Second Season"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 25,
+      "status": "FINISHED",
+      "averageScore": 83,
+      "coverImage": "https://image.tmdb.org/t/p/w342/cPUlAO5or9ZQBN9q8IeglpHBX4x.jpg",
+      "url": "https://aniabyss.xyz/anime/assassination-classroom-second-season"
+    },
+    {
+      "anilistId": 101921,
+      "slug": "kaguya-sama-love-is-war",
+      "title": {
+        "english": "Kaguya-sama: Love is War",
+        "romaji": "Kaguya-sama wa Kokurasetai: Tensaitachi no Renai Zunousen",
+        "native": null,
+        "userPreferred": "Kaguya-sama: Love is War"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 83,
+      "coverImage": "https://image.tmdb.org/t/p/w342/5khbC6AuNgnvnoDbjIMKCOhEtIc.jpg",
+      "url": "https://aniabyss.xyz/anime/kaguya-sama-love-is-war"
+    },
+    {
+      "anilistId": 106625,
+      "slug": "haikyu-season-4",
+      "title": {
+        "english": "HAIKYU!! Season 4",
+        "romaji": "Haikyuu!! Season 4",
+        "native": null,
+        "userPreferred": "HAIKYU!! Season 4"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 83,
+      "coverImage": "https://image.tmdb.org/t/p/w342/hugp8cAZyU4MEvEZZFOOrCKssNM.jpg",
+      "url": "https://aniabyss.xyz/anime/haikyu-season-4"
+    },
+    {
+      "anilistId": 108632,
+      "slug": "rezero-starting-life-in-another-world-season-2",
+      "title": {
+        "english": "Re:ZERO -Starting Life in Another World- Season 2",
+        "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season",
+        "native": null,
+        "userPreferred": "Re:ZERO -Starting Life in Another World- Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 25,
+      "status": "FINISHED",
+      "averageScore": 83,
+      "coverImage": "https://image.tmdb.org/t/p/w342/mUw75Em5nZLAgiDyy7eTjZ1ZPjQ.jpg",
+      "url": "https://aniabyss.xyz/anime/rezero-starting-life-in-another-world-season-2"
+    },
+    {
+      "anilistId": 127230,
+      "slug": "chainsaw-man",
+      "title": {
+        "english": "Chainsaw Man",
+        "romaji": "Chainsaw Man",
+        "native": null,
+        "userPreferred": "Chainsaw Man"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 83,
+      "coverImage": "https://image.tmdb.org/t/p/w342/npdB6eFzizki0WaZ1OvKcJrWe97.jpg",
+      "url": "https://aniabyss.xyz/anime/chainsaw-man"
+    },
+    {
+      "anilistId": 129201,
+      "slug": "summer-time-rendering",
+      "title": {
+        "english": "Summer Time Rendering",
+        "romaji": "Summer Time Render",
+        "native": null,
+        "userPreferred": "Summer Time Rendering"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 25,
+      "status": "FINISHED",
+      "averageScore": 83,
+      "coverImage": "https://image.tmdb.org/t/p/w342/m9e7chRW8Q8Go1Dv00RCUHbMoNe.jpg",
+      "url": "https://aniabyss.xyz/anime/summer-time-rendering"
+    },
+    {
+      "anilistId": 140960,
+      "slug": "spy-x-family",
+      "title": {
+        "english": "SPY x FAMILY",
+        "romaji": "SPY×FAMILY",
+        "native": null,
+        "userPreferred": "SPY x FAMILY"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 83,
+      "coverImage": "https://image.tmdb.org/t/p/w342/7NAvPYPAu7MeHwP8E9sn81PqsRh.jpg",
+      "url": "https://aniabyss.xyz/anime/spy-x-family"
+    },
+    {
+      "anilistId": 173172,
+      "slug": "dorohedoro-season-2",
+      "title": {
+        "english": "Dorohedoro Season 2",
+        "romaji": "Dorohedoro Season 2",
+        "native": null,
+        "userPreferred": "Dorohedoro Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "ONA",
+      "episodes": 11,
+      "status": "FINISHED",
+      "averageScore": 83,
+      "coverImage": "https://image.tmdb.org/t/p/w342/pfHfIPzYmmtOlCsvxrkAFCjyyD8.jpg",
+      "url": "https://aniabyss.xyz/anime/dorohedoro-season-2"
+    },
+    {
+      "anilistId": 182205,
+      "slug": "that-time-i-got-reincarnated-as-a-slime-season-4",
+      "title": {
+        "english": "That Time I Got Reincarnated as a Slime Season 4",
+        "romaji": "Tensei Shitara Slime Datta Ken 4th Season Part 1 & 2",
+        "native": null,
+        "userPreferred": "That Time I Got Reincarnated as a Slime Season 4"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 83,
+      "coverImage": "https://image.tmdb.org/t/p/w342/pzujcdPAoH361NObVrtbA7zACE7.jpg",
+      "url": "https://aniabyss.xyz/anime/that-time-i-got-reincarnated-as-a-slime-season-4"
+    },
+    {
+      "anilistId": 184951,
+      "slug": "you-and-i-are-polar-opposites",
+      "title": {
+        "english": "You and I Are Polar Opposites",
+        "romaji": "Seihantai na Kimi to Boku",
+        "native": null,
+        "userPreferred": "You and I Are Polar Opposites"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 83,
+      "coverImage": "https://image.tmdb.org/t/p/w342/9hRuMU33DBz4z1vaYBRqLLuFFbQ.jpg",
+      "url": "https://aniabyss.xyz/anime/you-and-i-are-polar-opposites"
+    },
+    {
+      "anilistId": 186497,
+      "slug": "the-ramparts-of-ice",
+      "title": {
+        "english": "The Ramparts of Ice",
+        "romaji": "Koori no Jouheki",
+        "native": null,
+        "userPreferred": "The Ramparts of Ice"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 14,
+      "status": "FINISHED",
+      "averageScore": 83,
+      "coverImage": "https://image.tmdb.org/t/p/w342/rke9UC2QrogvxiQD9TGpbvqDosi.jpg",
+      "url": "https://aniabyss.xyz/anime/the-ramparts-of-ice"
+    },
+    {
+      "anilistId": 199221,
+      "slug": "dr-stone-science-future-cour-3",
+      "title": {
+        "english": "Dr. STONE SCIENCE FUTURE Cour 3",
+        "romaji": "Dr. STONE: SCIENCE FUTURE Part 3",
+        "native": null,
+        "userPreferred": "Dr. STONE SCIENCE FUTURE Cour 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 83,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199221-TReDQMNhslHu.jpg",
+      "url": "https://aniabyss.xyz/anime/dr-stone-science-future-cour-3"
+    },
+    {
+      "anilistId": 213805,
+      "slug": "the-ramparts-of-ice-season-2",
+      "title": {
+        "english": "The Ramparts of Ice Season 2",
+        "romaji": "Koori no Jouheki 2nd Season",
+        "native": null,
+        "userPreferred": "The Ramparts of Ice Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 82,
+      "coverImage": "https://image.tmdb.org/t/p/w342/A2h4bwSPlpnl2E3FQQiILl0Gk27.jpg",
+      "url": "https://aniabyss.xyz/anime/the-ramparts-of-ice-season-2"
+    },
+    {
+      "anilistId": 1735,
+      "slug": "naruto-shippuden",
+      "title": {
+        "english": "Naruto: Shippuden",
+        "romaji": "NARUTO: Shippuuden",
+        "native": null,
+        "userPreferred": "Naruto: Shippuden"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 500,
+      "status": "FINISHED",
+      "averageScore": 82,
+      "coverImage": "https://image.tmdb.org/t/p/w342/kV27j3Nz4d5z8u6mN3EJw9RiLg2.jpg",
+      "url": "https://aniabyss.xyz/anime/naruto-shippuden"
+    },
+    {
+      "anilistId": 21087,
+      "slug": "one-punch-man",
+      "title": {
+        "english": "One-Punch Man",
+        "romaji": "One Punch Man",
+        "native": null,
+        "userPreferred": "One-Punch Man"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 82,
+      "coverImage": "https://image.tmdb.org/t/p/w342/dT10AxJIXVvRwFAew4tt2RhzJrD.jpg",
+      "url": "https://aniabyss.xyz/anime/one-punch-man"
+    },
+    {
+      "anilistId": 52588,
+      "slug": "kaiju-no-8",
+      "title": {
+        "english": "Kaiju No. 8",
+        "romaji": "Kaijuu 8-gou",
+        "native": null,
+        "userPreferred": "Kaiju No. 8"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 82,
+      "coverImage": "https://image.tmdb.org/t/p/w342/83yDUQVpdhv8ePy3nbTRzFaKYuQ.jpg",
+      "url": "https://aniabyss.xyz/anime/kaiju-no-8"
+    },
+    {
+      "anilistId": 100922,
+      "slug": "grand-blue-dreaming",
+      "title": {
+        "english": "Grand Blue Dreaming",
+        "romaji": "Grand Blue",
+        "native": null,
+        "userPreferred": "Grand Blue Dreaming"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 82,
+      "coverImage": "https://image.tmdb.org/t/p/w342/nddhOysUifZrvkk5NmnA69lnY1N.jpg",
+      "url": "https://aniabyss.xyz/anime/grand-blue-dreaming"
+    },
+    {
+      "anilistId": 108465,
+      "slug": "mushoku-tensei-jobless-reincarnation",
+      "title": {
+        "english": "Mushoku Tensei: Jobless Reincarnation",
+        "romaji": "Mushoku Tensei: Isekai Ittara Honki Dasu",
+        "native": null,
+        "userPreferred": "Mushoku Tensei: Jobless Reincarnation"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hijdi",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 82,
+      "coverImage": "https://image.tmdb.org/t/p/w342/gLKOYIMyKlUHW0SVdskhgf9C0yy.jpg",
+      "url": "https://aniabyss.xyz/anime/mushoku-tensei-jobless-reincarnation"
+    },
+    {
+      "anilistId": 108511,
+      "slug": "that-time-i-got-reincarnated-as-a-slime-season-2",
+      "title": {
+        "english": "That Time I Got Reincarnated as a Slime Season 2",
+        "romaji": "Tensei Shitara Slime Datta Ken 2nd Season",
+        "native": null,
+        "userPreferred": "That Time I Got Reincarnated as a Slime Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 82,
+      "coverImage": "https://image.tmdb.org/t/p/w342/6Xxpai7imDwLPbA4vwYKBkcCJny.jpg",
+      "url": "https://aniabyss.xyz/anime/that-time-i-got-reincarnated-as-a-slime-season-2"
+    },
+    {
+      "anilistId": 136804,
+      "slug": "konosuba-gods-blessing-on-this-wonderful-world-3",
+      "title": {
+        "english": "KONOSUBA -God's blessing on this wonderful world! 3",
+        "romaji": "Kono Subarashii Sekai ni Shukufuku wo! 3",
+        "native": null,
+        "userPreferred": "KONOSUBA -God's blessing on this wonderful world! 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 11,
+      "status": "FINISHED",
+      "averageScore": 82,
+      "coverImage": "https://image.tmdb.org/t/p/w342/eeR84aabVTBesyyQVj3cqdFHyoI.jpg",
+      "url": "https://aniabyss.xyz/anime/konosuba-gods-blessing-on-this-wonderful-world-3"
+    },
+    {
+      "anilistId": 154768,
+      "slug": "my-dress-up-darling-season-2",
+      "title": {
+        "english": "My Dress-Up Darling Season 2",
+        "romaji": "Sono Bisque Doll wa Koi wo Suru Season 2",
+        "native": null,
+        "userPreferred": "My Dress-Up Darling Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 82,
+      "coverImage": "https://image.tmdb.org/t/p/w342/j5tZc3bbdxLQic4TmFATwSkTIPa.jpg",
+      "url": "https://aniabyss.xyz/anime/my-dress-up-darling-season-2"
+    },
+    {
+      "anilistId": 162670,
+      "slug": "dr-stone-new-world-part-2",
+      "title": {
+        "english": "Dr. STONE New World Part 2",
+        "romaji": "Dr. STONE: NEW WORLD Part 2",
+        "native": null,
+        "userPreferred": "Dr. STONE New World Part 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 11,
+      "status": "FINISHED",
+      "averageScore": 82,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx162670-07XrFq2hreTx.jpg",
+      "url": "https://aniabyss.xyz/anime/dr-stone-new-world-part-2"
+    },
+    {
+      "anilistId": 172019,
+      "slug": "dr-stone-science-future",
+      "title": {
+        "english": "Dr. STONE SCIENCE FUTURE",
+        "romaji": "Dr. STONE: SCIENCE FUTURE",
+        "native": null,
+        "userPreferred": "Dr. STONE SCIENCE FUTURE"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 82,
+      "coverImage": "https://image.tmdb.org/t/p/w342/nKhEks4Lxgv63cyivxnXdtIG1tg.jpg",
+      "url": "https://aniabyss.xyz/anime/dr-stone-science-future"
+    },
+    {
+      "anilistId": 177937,
+      "slug": "spy-x-family-season-3",
+      "title": {
+        "english": "SPY x FAMILY Season 3",
+        "romaji": "SPY×FAMILY Season 3",
+        "native": null,
+        "userPreferred": "SPY x FAMILY Season 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 82,
+      "coverImage": "https://image.tmdb.org/t/p/w342/vzn5mTd2fcv9W5M52FKxCV7Oc.jpg",
+      "url": "https://aniabyss.xyz/anime/spy-x-family-season-3"
+    },
+    {
+      "anilistId": 178025,
+      "slug": "gachiakuta",
+      "title": {
+        "english": "Gachiakuta",
+        "romaji": "Gachiakuta",
+        "native": null,
+        "userPreferred": "Gachiakuta"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 82,
+      "coverImage": "https://image.tmdb.org/t/p/w342/jH78nLFrTU6aP7hY7KO6DZHFLoX.jpg",
+      "url": "https://aniabyss.xyz/anime/gachiakuta"
+    },
+    {
+      "anilistId": 182300,
+      "slug": "wistoria-wand-and-sword-season-2",
+      "title": {
+        "english": "Wistoria: Wand and Sword Season 2",
+        "romaji": "Tsue to Tsurugi no Wistoria Season 2",
+        "native": null,
+        "userPreferred": "Wistoria: Wand and Sword Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 82,
+      "coverImage": "https://image.tmdb.org/t/p/w342/qM8e4T39sOsKUL9TZDYQB0Fwqeb.jpg",
+      "url": "https://aniabyss.xyz/anime/wistoria-wand-and-sword-season-2"
+    },
+    {
+      "anilistId": 199111,
+      "slug": "grand-blue-dreaming-season-3",
+      "title": {
+        "english": "Grand Blue Dreaming Season 3",
+        "romaji": "Grand Blue Season 3",
+        "native": null,
+        "userPreferred": "Grand Blue Dreaming Season 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 82,
+      "coverImage": "https://image.tmdb.org/t/p/w342/ii1yrluzWisy1rygSKz8lJkAkil.jpg",
+      "url": "https://aniabyss.xyz/anime/grand-blue-dreaming-season-3"
+    },
+    {
+      "anilistId": 21355,
+      "slug": "rezero-starting-life-in-another-world",
+      "title": {
+        "english": "Re:ZERO -Starting Life in Another World-",
+        "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu",
+        "native": null,
+        "userPreferred": "Re:ZERO -Starting Life in Another World-"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi,Japanese,English",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 81,
+      "coverImage": "https://image.tmdb.org/t/p/w342/6EYfBH5i43GXz1eXML5oqtYlDyz.jpg",
+      "url": "https://aniabyss.xyz/anime/rezero-starting-life-in-another-world"
+    },
+    {
+      "anilistId": 21699,
+      "slug": "konosuba-gods-blessing-on-this-wonderful-world-2",
+      "title": {
+        "english": "KONOSUBA -God's blessing on this wonderful world! 2",
+        "romaji": "Kono Subarashii Sekai ni Shukufuku wo! 2",
+        "native": null,
+        "userPreferred": "KONOSUBA -God's blessing on this wonderful world! 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 10,
+      "status": "FINISHED",
+      "averageScore": 81,
+      "coverImage": "https://image.tmdb.org/t/p/w342/5I9cDe0njiCNwnXhcx4Acuq4GiO.jpg",
+      "url": "https://aniabyss.xyz/anime/konosuba-gods-blessing-on-this-wonderful-world-2"
+    },
+    {
+      "anilistId": 105333,
+      "slug": "dr-stone",
+      "title": {
+        "english": "Dr. STONE",
+        "romaji": "Dr. STONE",
+        "native": null,
+        "userPreferred": "Dr. STONE"
+      },
+      "dubType": "Hindi Dubbed, Multi Audio",
+      "audioLanguages": "Japanese, Hindi,",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 81,
+      "coverImage": "https://image.tmdb.org/t/p/w342/xbZQ3fDl0y5mt0ARwfeyrgQ4JTw.jpg",
+      "url": "https://aniabyss.xyz/anime/dr-stone"
+    },
+    {
+      "anilistId": 106286,
+      "slug": "weathering-with-you",
+      "title": {
+        "english": "Weathering With You",
+        "romaji": "Tenki no Ko",
+        "native": null,
+        "userPreferred": "Weathering With You"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "MOVIE",
+      "episodes": 1,
+      "status": "FINISHED",
+      "averageScore": 81,
+      "coverImage": "https://image.tmdb.org/t/p/w342/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg",
+      "url": "https://aniabyss.xyz/anime/weathering-with-you"
+    },
+    {
+      "anilistId": 113936,
+      "slug": "dr-stone-stone-wars",
+      "title": {
+        "english": "Dr. STONE: STONE WARS",
+        "romaji": "Dr. STONE: STONE WARS",
+        "native": null,
+        "userPreferred": "Dr. STONE: STONE WARS"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 11,
+      "status": "FINISHED",
+      "averageScore": 81,
+      "coverImage": "https://image.tmdb.org/t/p/w342/u4yhSyxR4NOCLVfFXjKRQT1tGFs.jpg",
+      "url": "https://aniabyss.xyz/anime/dr-stone-stone-wars"
+    },
+    {
+      "anilistId": 124080,
+      "slug": "horimiya",
+      "title": {
+        "english": "Horimiya",
+        "romaji": "Horimiya",
+        "native": null,
+        "userPreferred": "Horimiya"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 81,
+      "coverImage": "https://image.tmdb.org/t/p/w342/iSOKGl5KIeOCAtigUDCfFZe2cOi.jpg",
+      "url": "https://aniabyss.xyz/anime/horimiya"
+    },
+    {
+      "anilistId": 131518,
+      "slug": "dr-stone-new-world",
+      "title": {
+        "english": "Dr. STONE New World",
+        "romaji": "Dr. STONE: NEW WORLD",
+        "native": null,
+        "userPreferred": "Dr. STONE New World"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 11,
+      "status": "FINISHED",
+      "averageScore": 81,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131518-RU7RoUmGb2sP.jpg",
+      "url": "https://aniabyss.xyz/anime/dr-stone-new-world"
+    },
+    {
+      "anilistId": 134732,
+      "slug": "aoashi",
+      "title": {
+        "english": "Aoashi",
+        "romaji": "Aoashi",
+        "native": null,
+        "userPreferred": "Aoashi"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 81,
+      "coverImage": "https://image.tmdb.org/t/p/w342/erwRgEPtUtyv3Vkmxt0MhjKi5kA.jpg",
+      "url": "https://aniabyss.xyz/anime/aoashi"
+    },
+    {
+      "anilistId": 142770,
+      "slug": "suzume",
+      "title": {
+        "english": "Suzume",
+        "romaji": "Suzume no Tojimari",
+        "native": null,
+        "userPreferred": "Suzume"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "MOVIE",
+      "episodes": 1,
+      "status": "FINISHED",
+      "averageScore": 81,
+      "coverImage": "https://image.tmdb.org/t/p/w342/yStW1TXF5s7Tbtu9KjIZEaWl6HL.jpg",
+      "url": "https://aniabyss.xyz/anime/suzume"
+    },
+    {
+      "anilistId": 146065,
+      "slug": "mushoku-tensei-jobless-reincarnation-season-2",
+      "title": {
+        "english": "Mushoku Tensei: Jobless Reincarnation Season 2",
+        "romaji": "Mushoku Tensei II: Isekai Ittara Honki Dasu",
+        "native": null,
+        "userPreferred": "Mushoku Tensei: Jobless Reincarnation Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 81,
+      "coverImage": "https://image.tmdb.org/t/p/w342/pAlsYh0zv4vkkD3tjfpCqh3BMXC.jpg",
+      "url": "https://aniabyss.xyz/anime/mushoku-tensei-jobless-reincarnation-season-2"
+    },
+    {
+      "anilistId": 158928,
+      "slug": "spy-x-family-code-white",
+      "title": {
+        "english": "SPY x FAMILY CODE: White",
+        "romaji": "SPY×FAMILY CODE: White",
+        "native": null,
+        "userPreferred": "SPY x FAMILY CODE: White"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "MOVIE",
+      "episodes": 1,
+      "status": "FINISHED",
+      "averageScore": 81,
+      "coverImage": "https://image.tmdb.org/t/p/w342/xlIQf4y9eB14iYzNN142tROIWON.jpg",
+      "url": "https://aniabyss.xyz/anime/spy-x-family-code-white"
+    },
+    {
+      "anilistId": 163132,
+      "slug": "horimiya-the-missing-pieces",
+      "title": {
+        "english": "Horimiya: The Missing Pieces",
+        "romaji": "Horimiya: piece",
+        "native": null,
+        "userPreferred": "Horimiya: The Missing Pieces"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 81,
+      "coverImage": "https://image.tmdb.org/t/p/w342/aEJVHbXaC94y6thJ3nA6lBBnHjs.jpg",
+      "url": "https://aniabyss.xyz/anime/horimiya-the-missing-pieces"
+    },
+    {
+      "anilistId": 170942,
+      "slug": "blue-box",
+      "title": {
+        "english": "Blue Box",
+        "romaji": "Ao no Hako",
+        "native": null,
+        "userPreferred": "Blue Box"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "ONA",
+      "episodes": 25,
+      "status": "FINISHED",
+      "averageScore": 81,
+      "coverImage": "https://image.tmdb.org/t/p/w342/sN3TuYevEPWxZhwcp6I2PJRW1jl.jpg",
+      "url": "https://aniabyss.xyz/anime/blue-box"
+    },
+    {
+      "anilistId": 196187,
+      "slug": "smoking-behind-the-supermarket-with-you",
+      "title": {
+        "english": "Smoking Behind the Supermarket with You",
+        "romaji": "Super no Ura de Yani Suu Futari",
+        "native": null,
+        "userPreferred": "Smoking Behind the Supermarket with You"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 81,
+      "coverImage": "https://image.tmdb.org/t/p/w342/n8ZvVflzDKN3vXe85F1KdC5CFf9.jpg",
+      "url": "https://aniabyss.xyz/anime/smoking-behind-the-supermarket-with-you"
+    },
+    {
+      "anilistId": 180136,
+      "slug": "the-exiled-heavy-knight-knows-how-to-game-the-system",
+      "title": {
+        "english": "The Exiled Heavy Knight Knows How to Game the System",
+        "romaji": "The Exiled Heavy Knight Knows How to Game the System",
+        "native": null,
+        "userPreferred": "The Exiled Heavy Knight Knows How to Game the System"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese, English",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/bADzMfofNWYdxLnlqNuMkO6du34.jpg",
+      "url": "https://aniabyss.xyz/anime/the-exiled-heavy-knight-knows-how-to-game-the-system"
+    },
+    {
+      "anilistId": 206814,
+      "slug": "dragon-ball-super-beerus",
+      "title": {
+        "english": "Dragon Ball Super: Beerus",
+        "romaji": "Dragon Ball Super: Beerus",
+        "native": "ドラゴンボール超 ビルス",
+        "userPreferred": "Dragon Ball Super: Beerus"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 19,
+      "status": "RELEASING",
+      "averageScore": 80,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206814-PVVzRbf1IQpe.jpg",
+      "url": "https://aniabyss.xyz/anime/dragon-ball-super-beerus"
+    },
+    {
+      "anilistId": 189123,
+      "slug": "blue-box-season-2",
+      "title": {
+        "english": "Blue Box Season 2",
+        "romaji": "Ao no Hako Season 2",
+        "native": null,
+        "userPreferred": "Blue Box Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/v0bZiAgziegFFaC7XDphUJX7zQI.jpg",
+      "url": "https://aniabyss.xyz/anime/blue-box-season-2"
+    },
+    {
+      "anilistId": 20,
+      "slug": "naruto",
+      "title": {
+        "english": "Naruto",
+        "romaji": "NARUTO",
+        "native": null,
+        "userPreferred": "Naruto"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 220,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/xppeysfvDKVx775MFuH8Z9BlpMk.jpg",
+      "url": "https://aniabyss.xyz/anime/naruto"
+    },
+    {
+      "anilistId": 41402,
+      "slug": "welcome-to-demon-school-iruma-kun-season-2",
+      "title": {
+        "english": "Welcome to Demon School! Iruma-kun Season 2",
+        "romaji": "Mairimashita! Iruma-kun 2nd Season",
+        "native": null,
+        "userPreferred": "Welcome to Demon School! Iruma-kun Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 21,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/dxhJAOBZ4AXfceYMMyur5IKFHDH.jpg",
+      "url": "https://aniabyss.xyz/anime/welcome-to-demon-school-iruma-kun-season-2"
+    },
+    {
+      "anilistId": 58913,
+      "slug": "the-summer-hikaru-died",
+      "title": {
+        "english": "The Summer Hikaru Died",
+        "romaji": "Hikaru ga Shinda Natsu",
+        "native": null,
+        "userPreferred": "The Summer Hikaru Died"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/x0wiTO87UMiVCUe24nKaHlp7AIc.jpg",
+      "url": "https://aniabyss.xyz/anime/the-summer-hikaru-died"
+    },
+    {
+      "anilistId": 101280,
+      "slug": "that-time-i-got-reincarnated-as-a-slime",
+      "title": {
+        "english": "That Time I Got Reincarnated as a Slime",
+        "romaji": "Tensei Shitara Slime Datta Ken",
+        "native": null,
+        "userPreferred": "That Time I Got Reincarnated as a Slime"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/pzujcdPAoH361NObVrtbA7zACE7.jpg",
+      "url": "https://aniabyss.xyz/anime/that-time-i-got-reincarnated-as-a-slime"
+    },
+    {
+      "anilistId": 131680,
+      "slug": "black-clover-sword-of-the-wizard-king",
+      "title": {
+        "english": "Black Clover: Sword of the Wizard King",
+        "romaji": "Black Clover: Mahou Tei no Ken",
+        "native": null,
+        "userPreferred": "Black Clover: Sword of the Wizard King"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "MOVIE",
+      "episodes": 1,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/9YEGawvjaRgnyW6QVcUhFJPFDco.jpg",
+      "url": "https://aniabyss.xyz/anime/black-clover-sword-of-the-wizard-king"
+    },
+    {
+      "anilistId": 132405,
+      "slug": "my-dress-up-darling",
+      "title": {
+        "english": "My Dress-Up Darling",
+        "romaji": "Sono Bisque Doll wa Koi wo Suru",
+        "native": null,
+        "userPreferred": "My Dress-Up Darling"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/wzzLEUUrBT3Hr0FF9HrXxV6CsBF.jpg",
+      "url": "https://aniabyss.xyz/anime/my-dress-up-darling"
+    },
+    {
+      "anilistId": 133844,
+      "slug": "overlord-iv",
+      "title": {
+        "english": "Overlord IV",
+        "romaji": "Overlord IV",
+        "native": null,
+        "userPreferred": "Overlord IV"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/lB0IMdLr4rwbBGx0aYVSjXvxzh.jpg",
+      "url": "https://aniabyss.xyz/anime/overlord-iv"
+    },
+    {
+      "anilistId": 137662,
+      "slug": "release-that-witch",
+      "title": {
+        "english": "Release that Witch",
+        "romaji": "Fangkai Nage Nüwu",
+        "native": null,
+        "userPreferred": "Release that Witch"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 8,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/ygXvdkB7Ue9ELUUlQe7wFh5fdJa.jpg",
+      "url": "https://aniabyss.xyz/anime/release-that-witch"
+    },
+    {
+      "anilistId": 137908,
+      "slug": "the-wrong-way-to-use-healing-magic",
+      "title": {
+        "english": "The Wrong Way to Use Healing Magic",
+        "romaji": "The Wrong Way to Use Healing Magic",
+        "native": null,
+        "userPreferred": "The Wrong Way to Use Healing Magic"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese, English",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/uQEbcmuUwDfPiVUIRCF6d57eErM.jpg",
+      "url": "https://aniabyss.xyz/anime/the-wrong-way-to-use-healing-magic"
+    },
+    {
+      "anilistId": 145545,
+      "slug": "classroom-of-the-elite-season-2",
+      "title": {
+        "english": "Classroom of the Elite Season 2",
+        "romaji": "Classroom of the Elite Season 2",
+        "native": null,
+        "userPreferred": "Classroom of the Elite Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese, English",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/lLD9Xg5bASKrUAp7bLCm7s8WbKW.jpg",
+      "url": "https://aniabyss.xyz/anime/classroom-of-the-elite-season-2"
+    },
+    {
+      "anilistId": 146066,
+      "slug": "classroom-of-the-elite-season-3",
+      "title": {
+        "english": "Classroom of the Elite Season 3",
+        "romaji": "Classroom of the Elite Season 3",
+        "native": null,
+        "userPreferred": "Classroom of the Elite Season 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese, English",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/wyATdDDS7T6hMwtI7AnMMjVwsGA.jpg",
+      "url": "https://aniabyss.xyz/anime/classroom-of-the-elite-season-3"
+    },
+    {
+      "anilistId": 151807,
+      "slug": "solo-leveling",
+      "title": {
+        "english": "Solo Leveling",
+        "romaji": "Ore dake Level Up na Ken",
+        "native": null,
+        "userPreferred": "Solo Leveling"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/geCRueV3ElhRTr0xtJuEWJt6dJ1.jpg",
+      "url": "https://aniabyss.xyz/anime/solo-leveling"
+    },
+    {
+      "anilistId": 155907,
+      "slug": "buddy-daddies",
+      "title": {
+        "english": "Buddy Daddies",
+        "romaji": "Buddy Daddies",
+        "native": null,
+        "userPreferred": "Buddy Daddies"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/l0zb33W1oLG8sI6n2rTjHCjpCWs.jpg",
+      "url": "https://aniabyss.xyz/anime/buddy-daddies"
+    },
+    {
+      "anilistId": 158927,
+      "slug": "spy-x-family-season-2",
+      "title": {
+        "english": "SPY x FAMILY Season 2",
+        "romaji": "SPY×FAMILY Season 2",
+        "native": null,
+        "userPreferred": "SPY x FAMILY Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/f4PmYfliarqfMeFNdnK6NZ6AU5i.jpg",
+      "url": "https://aniabyss.xyz/anime/spy-x-family-season-2"
+    },
+    {
+      "anilistId": 162804,
+      "slug": "alya-sometimes-hides-her-feelings-in-russian",
+      "title": {
+        "english": "Alya Sometimes Hides Her Feelings in Russian",
+        "romaji": "Alya Sometimes Hides Her Feelings in Russian",
+        "native": null,
+        "userPreferred": "Alya Sometimes Hides Her Feelings in Russian"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese, English",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/hfnzByZIRj6rx8xaxzS2zDilei1.jpg",
+      "url": "https://aniabyss.xyz/anime/alya-sometimes-hides-her-feelings-in-russian"
+    },
+    {
+      "anilistId": 167152,
+      "slug": "sentenced-to-be-a-hero",
+      "title": {
+        "english": "Sentenced to Be a Hero",
+        "romaji": "Yuusha Kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku",
+        "native": null,
+        "userPreferred": "Sentenced to Be a Hero"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/k8bh5mvHDx3czHSF56v9lRyulLC.jpg",
+      "url": "https://aniabyss.xyz/anime/sentenced-to-be-a-hero"
+    },
+    {
+      "anilistId": 171457,
+      "slug": "makeine-too-many-losing-heroines",
+      "title": {
+        "english": "Makeine: Too Many Losing Heroines!",
+        "romaji": "Make Heroine ga Oosugiru!",
+        "native": null,
+        "userPreferred": "Makeine: Too Many Losing Heroines!"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/nLBBhmzN6tPhxMy9aFzDqMbAc4V.jpg",
+      "url": "https://aniabyss.xyz/anime/makeine-too-many-losing-heroines"
+    },
+    {
+      "anilistId": 176702,
+      "slug": "teogonia",
+      "title": {
+        "english": "Teogonia",
+        "romaji": "Teogonia",
+        "native": null,
+        "userPreferred": "Teogonia"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese, English",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/dArN5fB83bca4jtIVDj3ZRI63Jq.jpg",
+      "url": "https://aniabyss.xyz/anime/teogonia"
+    },
+    {
+      "anilistId": 190569,
+      "slug": "jaadugar-a-witch-in-mongolia",
+      "title": {
+        "english": "Jaadugar: A Witch in Mongolia",
+        "romaji": "Jaadugar: A Witch in Mongolia",
+        "native": null,
+        "userPreferred": "Jaadugar: A Witch in Mongolia"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese,",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/723NT7KY9xBFLYNNBaEEREbLaPC.jpg",
+      "url": "https://aniabyss.xyz/anime/jaadugar-a-witch-in-mongolia"
+    },
+    {
+      "anilistId": 1792586272816,
+      "slug": "devil-may-cry",
+      "title": {
+        "english": "Devil May Cry",
+        "romaji": "Devil May Cry",
+        "native": null,
+        "userPreferred": "Devil May Cry"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 8,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://image.tmdb.org/t/p/w342/9YA4ko7x1o2NS65lDrlKAuNAqjJ.jpg",
+      "url": "https://aniabyss.xyz/anime/devil-may-cry"
+    },
+    {
+      "anilistId": 1792733610501,
+      "slug": "devil-may-cry-season-2",
+      "title": {
+        "english": "Devil May Cry Season 2",
+        "romaji": "Devil May Cry Season 2",
+        "native": null,
+        "userPreferred": "Devil May Cry Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 8,
+      "status": "FINISHED",
+      "averageScore": 80,
+      "coverImage": "https://a.storyblok.com/f/178900/1500x2222/a89d4d6793/devil-may-cry-s2-kv.jpeg",
+      "url": "https://aniabyss.xyz/anime/devil-may-cry-season-2"
+    },
+    {
+      "anilistId": 124153,
+      "slug": "sk8-the-infinity",
+      "title": {
+        "english": "SK8 the Infinity",
+        "romaji": "SK∞",
+        "native": null,
+        "userPreferred": "SK8 the Infinity"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 79,
+      "coverImage": "https://image.tmdb.org/t/p/w342/kZHnqxP16mb2pVYthJfT4buYk4P.jpg",
+      "url": "https://aniabyss.xyz/anime/sk8-the-infinity"
+    },
+    {
+      "anilistId": 269,
+      "slug": "bleach",
+      "title": {
+        "english": "Bleach",
+        "romaji": "BLEACH",
+        "native": null,
+        "userPreferred": "Bleach"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 366,
+      "status": "FINISHED",
+      "averageScore": 79,
+      "coverImage": "https://image.tmdb.org/t/p/w342/461sWAblO7ZHvnPI8UdhlgowmLW.jpg",
+      "url": "https://aniabyss.xyz/anime/bleach"
+    },
+    {
+      "anilistId": 14719,
+      "slug": "jojos-bizarre-adventure-2012",
+      "title": {
+        "english": "JoJo's Bizarre Adventure (2012)",
+        "romaji": "JoJo no Kimyou na Bouken (TV)",
+        "native": null,
+        "userPreferred": "JoJo's Bizarre Adventure (2012)"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 26,
+      "status": "FINISHED",
+      "averageScore": 79,
+      "coverImage": "https://cdn.myanimelist.net/images/anime/3/40409.jpg",
+      "url": "https://aniabyss.xyz/anime/jojos-bizarre-adventure-2012"
+    },
+    {
+      "anilistId": 20755,
+      "slug": "assassination-classroom",
+      "title": {
+        "english": "Assassination Classroom",
+        "romaji": "Ansatsu Kyoushitsu",
+        "native": null,
+        "userPreferred": "Assassination Classroom"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 22,
+      "status": "FINISHED",
+      "averageScore": 79,
+      "coverImage": "https://image.tmdb.org/t/p/w342/qf0l0nQ2t06Es3cSXflqx6l6vsJ.jpg",
+      "url": "https://aniabyss.xyz/anime/assassination-classroom"
+    },
+    {
+      "anilistId": 21202,
+      "slug": "konosuba-gods-blessing-on-this-wonderful-world",
+      "title": {
+        "english": "KONOSUBA -God's blessing on this wonderful world!",
+        "romaji": "Kono Subarashii Sekai ni Shukufuku wo!",
+        "native": null,
+        "userPreferred": "KONOSUBA -God's blessing on this wonderful world!"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 10,
+      "status": "FINISHED",
+      "averageScore": 79,
+      "coverImage": "https://m.media-amazon.com/images/I/71usoDBW-cL._AC_SL3840_.jpg",
+      "url": "https://aniabyss.xyz/anime/konosuba-gods-blessing-on-this-wonderful-world"
+    },
+    {
+      "anilistId": 97940,
+      "slug": "black-clover",
+      "title": {
+        "english": "Black Clover",
+        "romaji": "Black Clover",
+        "native": null,
+        "userPreferred": "Black Clover"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 170,
+      "status": "FINISHED",
+      "averageScore": 79,
+      "coverImage": "https://image.tmdb.org/t/p/w342/uZUtoVChBGhNj9OfrM2LYpwBm8E.jpg",
+      "url": "https://aniabyss.xyz/anime/black-clover"
+    },
+    {
+      "anilistId": 105228,
+      "slug": "dorohedoro",
+      "title": {
+        "english": "Dorohedoro",
+        "romaji": "Dorohedoro",
+        "native": null,
+        "userPreferred": "Dorohedoro"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 79,
+      "coverImage": "https://image.tmdb.org/t/p/w342/zSMmRTopPIRr6913KX8pyiV6zsK.jpg",
+      "url": "https://aniabyss.xyz/anime/dorohedoro"
+    },
+    {
+      "anilistId": 137822,
+      "slug": "blue-lock",
+      "title": {
+        "english": "BLUE LOCK",
+        "romaji": "Blue Lock",
+        "native": null,
+        "userPreferred": "BLUE LOCK"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 79,
+      "coverImage": "https://image.tmdb.org/t/p/w342/fcKH1NQzoTXiYO1OrhaFFwTKhBp.jpg",
+      "url": "https://aniabyss.xyz/anime/blue-lock"
+    },
+    {
+      "anilistId": 174576,
+      "slug": "wistoria-wand-and-sword",
+      "title": {
+        "english": "Wistoria: Wand and Sword",
+        "romaji": "Tsue to Tsurugi no Wistoria",
+        "native": null,
+        "userPreferred": "Wistoria: Wand and Sword"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 79,
+      "coverImage": "https://image.tmdb.org/t/p/w342/5n0IZQA9MiXn5JBKZibtNhhFSAZ.jpg",
+      "url": "https://aniabyss.xyz/anime/wistoria-wand-and-sword"
+    },
+    {
+      "anilistId": 178533,
+      "slug": "ranma12-2024",
+      "title": {
+        "english": "Ranma1/2 (2024)",
+        "romaji": "Ranma 1/2 (2024)",
+        "native": null,
+        "userPreferred": "Ranma1/2 (2024)"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 79,
+      "coverImage": "https://image.tmdb.org/t/p/w342/cDThx8yRYbdPOSgHbjihS4q7GYc.jpg",
+      "url": "https://aniabyss.xyz/anime/ranma12-2024"
+    },
+    {
+      "anilistId": 198188,
+      "slug": "tatsuki-fujimoto-17-26",
+      "title": {
+        "english": "Tatsuki Fujimoto 17-26",
+        "romaji": "Fujimoto Tatsuki 17-26",
+        "native": null,
+        "userPreferred": "Tatsuki Fujimoto 17-26"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "MOVIE",
+      "episodes": 1,
+      "status": "FINISHED",
+      "averageScore": 79,
+      "coverImage": "https://image.tmdb.org/t/p/w342/rVBxMx1IrBdxbxbBuOWK8kiurMB.jpg",
+      "url": "https://aniabyss.xyz/anime/tatsuki-fujimoto-17-26"
+    },
+    {
+      "anilistId": 20923,
+      "slug": "food-wars",
+      "title": {
+        "english": "Food Wars!",
+        "romaji": "Shokugeki no Souma",
+        "native": null,
+        "userPreferred": "Food Wars!"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 78,
+      "coverImage": "https://image.tmdb.org/t/p/w342/eAQHqcJXP0FBzXvQkIV5g5ZueZb.jpg",
+      "url": "https://aniabyss.xyz/anime/food-wars"
+    },
+    {
+      "anilistId": 21049,
+      "slug": "relife",
+      "title": {
+        "english": "ReLIFE",
+        "romaji": "ReLIFE",
+        "native": null,
+        "userPreferred": "ReLIFE"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "ONA",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 78,
+      "coverImage": "https://image.tmdb.org/t/p/w342/aRK64bB8hMsuZZnitebPyKqOR5d.jpg",
+      "url": "https://aniabyss.xyz/anime/relife"
+    },
+    {
+      "anilistId": 21518,
+      "slug": "food-wars-the-second-plate",
+      "title": {
+        "english": "Food Wars! The Second Plate",
+        "romaji": "Shokugeki no Souma: Ni no Sara",
+        "native": null,
+        "userPreferred": "Food Wars! The Second Plate"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 78,
+      "coverImage": "https://image.tmdb.org/t/p/w342/431XZL6ncMJNuyKhqS21WjGVCqJ.jpg",
+      "url": "https://aniabyss.xyz/anime/food-wars-the-second-plate"
+    },
+    {
+      "anilistId": 42249,
+      "slug": "tokyo-revengers",
+      "title": {
+        "english": "Tokyo Revengers",
+        "romaji": "Tokyo Revengers",
+        "native": null,
+        "userPreferred": "Tokyo Revengers"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 78,
+      "coverImage": "https://image.tmdb.org/t/p/w342/arB3L9pZZBSzUPSC8BEv8c3X0bF.jpg",
+      "url": "https://aniabyss.xyz/anime/tokyo-revengers"
+    },
+    {
+      "anilistId": 49784,
+      "slug": "welcome-to-demon-school-iruma-kun-season-3",
+      "title": {
+        "english": "Welcome to Demon School! Iruma-kun Season 3",
+        "romaji": "Mairimashita! Iruma-kun 3rd Season",
+        "native": null,
+        "userPreferred": "Welcome to Demon School! Iruma-kun Season 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 21,
+      "status": "FINISHED",
+      "averageScore": 78,
+      "coverImage": "https://image.tmdb.org/t/p/w342/jAiXI1pf3r8ZI3ovGRNdbR1KSaz.jpg",
+      "url": "https://aniabyss.xyz/anime/welcome-to-demon-school-iruma-kun-season-3"
+    },
+    {
+      "anilistId": 59177,
+      "slug": "kaiju-no-8-season-2",
+      "title": {
+        "english": "Kaiju No. 8 Season 2",
+        "romaji": "Kaijuu 8-gou 2nd Season",
+        "native": null,
+        "userPreferred": "Kaiju No. 8 Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 11,
+      "status": "FINISHED",
+      "averageScore": 78,
+      "coverImage": "https://i.pinimg.com/736x/4c/32/2b/4c322b1dfe6b42185cb3c8f62d8772e7.jpg",
+      "url": "https://aniabyss.xyz/anime/kaiju-no-8-season-2"
+    },
+    {
+      "anilistId": 99255,
+      "slug": "food-wars-the-third-plate",
+      "title": {
+        "english": "Food Wars! The Third Plate",
+        "romaji": "Shokugeki no Souma: San no Sara",
+        "native": null,
+        "userPreferred": "Food Wars! The Third Plate"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 78,
+      "coverImage": "https://image.tmdb.org/t/p/w342/eAQHqcJXP0FBzXvQkIV5g5ZueZb.jpg",
+      "url": "https://aniabyss.xyz/anime/food-wars-the-third-plate"
+    },
+    {
+      "anilistId": 131646,
+      "slug": "the-case-study-of-vanitas",
+      "title": {
+        "english": "The Case Study of Vanitas",
+        "romaji": "Vanitas no Carte",
+        "native": "ヴァニタスの手記",
+        "userPreferred": "The Case Study of Vanitas"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 78,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131646-cuyGfKcekZ62.jpg",
+      "url": "https://aniabyss.xyz/anime/the-case-study-of-vanitas"
+    },
+    {
+      "anilistId": 139518,
+      "slug": "tsukimichi-moonlit-fantasy-season-2",
+      "title": {
+        "english": "TSUKIMICHI -Moonlit Fantasy- Season 2",
+        "romaji": "Tsuki ga Michibiku Isekai Douchuu 2nd Season",
+        "native": null,
+        "userPreferred": "TSUKIMICHI -Moonlit Fantasy- Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 25,
+      "status": "FINISHED",
+      "averageScore": 78,
+      "coverImage": "https://image.tmdb.org/t/p/w342/nK23WmlB2pUohgih5LZkSZsnqYZ.jpg",
+      "url": "https://aniabyss.xyz/anime/tsukimichi-moonlit-fantasy-season-2"
+    },
+    {
+      "anilistId": 143338,
+      "slug": "the-angel-next-door-spoils-me-rotten",
+      "title": {
+        "english": "The Angel Next Door Spoils Me Rotten",
+        "romaji": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken",
+        "native": null,
+        "userPreferred": "The Angel Next Door Spoils Me Rotten"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 78,
+      "coverImage": "https://image.tmdb.org/t/p/w342/twCEEzmZZkgQIPXzw0JF350GO0P.jpg",
+      "url": "https://aniabyss.xyz/anime/the-angel-next-door-spoils-me-rotten"
+    },
+    {
+      "anilistId": 156822,
+      "slug": "that-time-i-got-reincarnated-as-a-slime-season-3",
+      "title": {
+        "english": "That Time I Got Reincarnated as a Slime Season 3",
+        "romaji": "Tensei Shitara Slime Datta Ken 3rd Season",
+        "native": null,
+        "userPreferred": "That Time I Got Reincarnated as a Slime Season 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 78,
+      "coverImage": "https://image.tmdb.org/t/p/w342/gD7xiNAtup59rg8PYhJ17W1iydg.jpg",
+      "url": "https://aniabyss.xyz/anime/that-time-i-got-reincarnated-as-a-slime-season-3"
+    },
+    {
+      "anilistId": 166610,
+      "slug": "mashle-magic-and-muscles-season-2",
+      "title": {
+        "english": "MASHLE: MAGIC AND MUSCLES Season 2",
+        "romaji": "MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen",
+        "native": null,
+        "userPreferred": "MASHLE: MAGIC AND MUSCLES Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 78,
+      "coverImage": "https://image.tmdb.org/t/p/w342/dzCABR0joqtA0flLYpWAXc8mML1.jpg",
+      "url": "https://aniabyss.xyz/anime/mashle-magic-and-muscles-season-2"
+    },
+    {
+      "anilistId": 195600,
+      "slug": "daemons-of-the-shadow-realm",
+      "title": {
+        "english": "Daemons of the Shadow Realm",
+        "romaji": "Yomi no Tsugai",
+        "native": null,
+        "userPreferred": "Daemons of the Shadow Realm"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 78,
+      "coverImage": "https://image.tmdb.org/t/p/w342/vIE1llfr1lcmzlsV4xn8vhgtlQN.jpg",
+      "url": "https://aniabyss.xyz/anime/daemons-of-the-shadow-realm"
+    },
+    {
+      "anilistId": 20832,
+      "slug": "overlord",
+      "title": {
+        "english": "Overlord",
+        "romaji": "Overlord",
+        "native": null,
+        "userPreferred": "Overlord"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 77,
+      "coverImage": "https://image.tmdb.org/t/p/w342/K8ZUjxaj9F0t3AwJDz8ypzBynM.jpg",
+      "url": "https://aniabyss.xyz/anime/overlord"
+    },
+    {
+      "anilistId": 39196,
+      "slug": "welcome-to-demon-school-iruma-kun",
+      "title": {
+        "english": "Welcome to Demon School! Iruma-kun",
+        "romaji": "Mairimashita! Iruma-kun",
+        "native": null,
+        "userPreferred": "Welcome to Demon School! Iruma-kun"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 23,
+      "status": "FINISHED",
+      "averageScore": 77,
+      "coverImage": "https://image.tmdb.org/t/p/w342/msqjiRwQiaGQpPdnG0Y4OYjDqL9.jpg",
+      "url": "https://aniabyss.xyz/anime/welcome-to-demon-school-iruma-kun"
+    },
+    {
+      "anilistId": 101474,
+      "slug": "overlord-iii",
+      "title": {
+        "english": "Overlord III",
+        "romaji": "Overlord III",
+        "native": null,
+        "userPreferred": "Overlord III"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 77,
+      "coverImage": "https://image.tmdb.org/t/p/w342/uuYAJYqawtCqZD9ftxDclu5zXPN.jpg",
+      "url": "https://aniabyss.xyz/anime/overlord-iii"
+    },
+    {
+      "anilistId": 108463,
+      "slug": "toilet-bound-hanako-kun",
+      "title": {
+        "english": "Toilet-bound Hanako-kun",
+        "romaji": "Jibaku Shounen Hanako-kun",
+        "native": "地縛少年 花子くん",
+        "userPreferred": "Toilet-bound Hanako-kun"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 77,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx108463-u03vrYnyB3L9.jpg",
+      "url": "https://aniabyss.xyz/anime/toilet-bound-hanako-kun"
+    },
+    {
+      "anilistId": 125206,
+      "slug": "tsukimichi-moonlit-fantasy",
+      "title": {
+        "english": "TSUKIMICHI -Moonlit Fantasy-",
+        "romaji": "Tsuki ga Michibiku Isekai Douchuu",
+        "native": null,
+        "userPreferred": "TSUKIMICHI -Moonlit Fantasy-"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 77,
+      "coverImage": "https://image.tmdb.org/t/p/w342/7XQ2dMEARAdUZQscnIJFPI54q3r.jpg",
+      "url": "https://aniabyss.xyz/anime/tsukimichi-moonlit-fantasy"
+    },
+    {
+      "anilistId": 154965,
+      "slug": "my-love-story-with-yamada-kun-at-lv999",
+      "title": {
+        "english": "My Love Story with Yamada-kun at Lv999",
+        "romaji": "Yamada-kun to Lv999 no Koi wo Suru",
+        "native": null,
+        "userPreferred": "My Love Story with Yamada-kun at Lv999"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 77,
+      "coverImage": "https://image.tmdb.org/t/p/w342/6RTMDyXZpzACsSg5AcRSUHMO8m2.jpg",
+      "url": "https://aniabyss.xyz/anime/my-love-story-with-yamada-kun-at-lv999"
+    },
+    {
+      "anilistId": 162896,
+      "slug": "the-elusive-samurai",
+      "title": {
+        "english": "The Elusive Samurai",
+        "romaji": "Nige Jouzu no Wakagimi",
+        "native": null,
+        "userPreferred": "The Elusive Samurai"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 77,
+      "coverImage": "https://image.tmdb.org/t/p/w342/8NJUcSC7okVHB2JuRdofh52WHY.jpg",
+      "url": "https://aniabyss.xyz/anime/the-elusive-samurai"
+    },
+    {
+      "anilistId": 163270,
+      "slug": "wind-breaker",
+      "title": {
+        "english": "WIND BREAKER",
+        "romaji": "WIND BREAKER",
+        "native": null,
+        "userPreferred": "WIND BREAKER"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 77,
+      "coverImage": "https://image.tmdb.org/t/p/w342/h9IHHVR6piicaaWOgNLSsvRSC3r.jpg",
+      "url": "https://aniabyss.xyz/anime/wind-breaker"
+    },
+    {
+      "anilistId": 170577,
+      "slug": "campfire-cooking-in-another-world-with-my-absurd-skill-season-2",
+      "title": {
+        "english": "Campfire Cooking in Another World with my Absurd Skill Season 2",
+        "romaji": "Tondemo Skill de Isekai Hourou Meshi 2",
+        "native": null,
+        "userPreferred": "Campfire Cooking in Another World with my Absurd Skill Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 77,
+      "coverImage": "https://image.tmdb.org/t/p/w342/eoLOpx0j0akJ8Lu3yMltubziPwu.jpg",
+      "url": "https://aniabyss.xyz/anime/campfire-cooking-in-another-world-with-my-absurd-skill-season-2"
+    },
+    {
+      "anilistId": 171637,
+      "slug": "rurouni-kenshin-kyoto-disturbance",
+      "title": {
+        "english": "Rurouni Kenshin -Kyoto Disturbance-",
+        "romaji": "Rurouni Kenshin: Meiji Kenkaku Romantan - Kyoto Douran",
+        "native": null,
+        "userPreferred": "Rurouni Kenshin -Kyoto Disturbance-"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 23,
+      "status": "FINISHED",
+      "averageScore": 77,
+      "coverImage": "https://image.tmdb.org/t/p/w342/zT77Y6iQGmYGBqbhQi0ySD60o9i.jpg",
+      "url": "https://aniabyss.xyz/anime/rurouni-kenshin-kyoto-disturbance"
+    },
+    {
+      "anilistId": 178680,
+      "slug": "wind-breaker-season-2",
+      "title": {
+        "english": "WIND BREAKER Season 2",
+        "romaji": "WIND BREAKER Season 2",
+        "native": null,
+        "userPreferred": "WIND BREAKER Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 77,
+      "coverImage": "https://image.tmdb.org/t/p/w342/gZfLoXRNCtZO0PuQ989xEPLkWWr.jpg",
+      "url": "https://aniabyss.xyz/anime/wind-breaker-season-2"
+    },
+    {
+      "anilistId": 185731,
+      "slug": "ranma12-2024-season-2",
+      "title": {
+        "english": "Ranma1/2 (2024) Season 2",
+        "romaji": "Ranma 1/2 (2024) 2nd Season",
+        "native": null,
+        "userPreferred": "Ranma1/2 (2024) Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 77,
+      "coverImage": "https://image.tmdb.org/t/p/w342/acnkGNxG48SuVlkQTKiH4WqzheN.jpg",
+      "url": "https://aniabyss.xyz/anime/ranma12-2024-season-2"
+    },
+    {
+      "anilistId": 192808,
+      "slug": "an-observation-log-of-my-fiance-who-calls-herself-a-villainess",
+      "title": {
+        "english": "An Observation Log of My Fiancée Who Calls Herself a Villainess",
+        "romaji": "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku.",
+        "native": null,
+        "userPreferred": "An Observation Log of My Fiancée Who Calls Herself a Villainess"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "ONA",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 77,
+      "coverImage": "https://image.tmdb.org/t/p/w342/xlpYhXiyX52t6Dtg1fFN0CqLbK4.jpg",
+      "url": "https://aniabyss.xyz/anime/an-observation-log-of-my-fiance-who-calls-herself-a-villainess"
+    },
+    {
+      "anilistId": 98659,
+      "slug": "classroom-of-the-elite",
+      "title": {
+        "english": "Classroom of the Elite",
+        "romaji": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
+        "native": null,
+        "userPreferred": "Classroom of the Elite"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/yuHanbUUIv2UWRxxQFt9n8jtmOJ.jpg",
+      "url": "https://aniabyss.xyz/anime/classroom-of-the-elite"
+    },
+    {
+      "anilistId": 20605,
+      "slug": "tokyo-ghoul",
+      "title": {
+        "english": "Tokyo Ghoul",
+        "romaji": "Tokyo Ghoul",
+        "native": null,
+        "userPreferred": "Tokyo Ghoul"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/4pBlCrKTZmL0kMKry6IK90gDkZ5.jpg",
+      "url": "https://aniabyss.xyz/anime/tokyo-ghoul"
+    },
+    {
+      "anilistId": 58502,
+      "slug": "zenshu",
+      "title": {
+        "english": "Zenshu",
+        "romaji": "Zenshuu.",
+        "native": null,
+        "userPreferred": "Zenshu"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/okRnvNLpduDKPUIyZbMxJkeek8D.jpg",
+      "url": "https://aniabyss.xyz/anime/zenshu"
+    },
+    {
+      "anilistId": 98437,
+      "slug": "overlord-ii",
+      "title": {
+        "english": "Overlord II",
+        "romaji": "Overlord II",
+        "native": null,
+        "userPreferred": "Overlord II"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/8HalOFuJMlMbuQo6EIileiTJ332.jpg",
+      "url": "https://aniabyss.xyz/anime/overlord-ii"
+    },
+    {
+      "anilistId": 109963,
+      "slug": "food-wars-the-fourth-plate",
+      "title": {
+        "english": "Food Wars! The Fourth Plate",
+        "romaji": "Shokugeki no Souma: Shin no Sara",
+        "native": null,
+        "userPreferred": "Food Wars! The Fourth Plate"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/eAQHqcJXP0FBzXvQkIV5g5ZueZb.jpg",
+      "url": "https://aniabyss.xyz/anime/food-wars-the-fourth-plate"
+    },
+    {
+      "anilistId": 141949,
+      "slug": "more-than-a-married-couple-but-not-lovers",
+      "title": {
+        "english": "More than a Married Couple, but Not Lovers.",
+        "romaji": "Fuufu Ijou, Koibito Miman.",
+        "native": null,
+        "userPreferred": "More than a Married Couple, but Not Lovers."
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/tEdCclmak7CHR5OzbusD94zdhUW.jpg",
+      "url": "https://aniabyss.xyz/anime/more-than-a-married-couple-but-not-lovers"
+    },
+    {
+      "anilistId": 147103,
+      "slug": "my-happy-marriage",
+      "title": {
+        "english": "My Happy Marriage",
+        "romaji": "Watashi no Shiawase na Kekkon",
+        "native": "わたしの幸せな結婚",
+        "userPreferred": "My Happy Marriage"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx147103-Om2LOXlhHNAe.png",
+      "url": "https://aniabyss.xyz/anime/my-happy-marriage"
+    },
+    {
+      "anilistId": 151801,
+      "slug": "mashle-magic-and-muscles",
+      "title": {
+        "english": "MASHLE: MAGIC AND MUSCLES",
+        "romaji": "MASHLE",
+        "native": null,
+        "userPreferred": "MASHLE: MAGIC AND MUSCLES"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/hfSh6ISwUvtvihITPMK6TPOWarK.jpg",
+      "url": "https://aniabyss.xyz/anime/mashle-magic-and-muscles"
+    },
+    {
+      "anilistId": 151806,
+      "slug": "tomo-chan-is-a-girl",
+      "title": {
+        "english": "Tomo-chan Is a Girl!",
+        "romaji": "Tomo-chan wa Onnanoko!",
+        "native": null,
+        "userPreferred": "Tomo-chan Is a Girl!"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/h9TN2BltJ9Q7FZ5BYGQcHfYfEGp.jpg",
+      "url": "https://aniabyss.xyz/anime/tomo-chan-is-a-girl"
+    },
+    {
+      "anilistId": 159831,
+      "slug": "zom-100-bucket-list-of-the-dead",
+      "title": {
+        "english": "Zom 100: Bucket List of the Dead",
+        "romaji": "Zom 100: Zombie ni Naru Made ni Shitai 100 no Koto",
+        "native": null,
+        "userPreferred": "Zom 100: Bucket List of the Dead"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/XzOeAppGpnsSAiK82idkg0BoCt.jpg",
+      "url": "https://aniabyss.xyz/anime/zom-100-bucket-list-of-the-dead"
+    },
+    {
+      "anilistId": 177709,
+      "slug": "sakamoto-days",
+      "title": {
+        "english": "SAKAMOTO DAYS",
+        "romaji": "SAKAMOTO DAYS",
+        "native": null,
+        "userPreferred": "SAKAMOTO DAYS"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 11,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/wRpCqsJFyKNuh5FMegNPrhzp2NF.jpg",
+      "url": "https://aniabyss.xyz/anime/sakamoto-days"
+    },
+    {
+      "anilistId": 178090,
+      "slug": "i-was-reincarnated-as-the-7th-prince-so-i-can-take-my-time-perfecting-my-magical-ability-season-2",
+      "title": {
+        "english": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability Season 2",
+        "romaji": "Tensei Shitara Dai Nana Ouji Datta node, Kimamani Majutsu wo Kiwamemasu 2nd Season",
+        "native": null,
+        "userPreferred": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/w2yBhzw20oh7oYxK8GC2ysr01q2.jpg",
+      "url": "https://aniabyss.xyz/anime/i-was-reincarnated-as-the-7th-prince-so-i-can-take-my-time-perfecting-my-magical-ability-season-2"
+    },
+    {
+      "anilistId": 182616,
+      "slug": "the-elusive-samurai-season-2",
+      "title": {
+        "english": "The Elusive Samurai Season 2",
+        "romaji": "Nige Jouzu no Wakagimi 2nd Season",
+        "native": null,
+        "userPreferred": "The Elusive Samurai Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/8NJUcSC7okVHB2JuRdofh52WHY.jpg",
+      "url": "https://aniabyss.xyz/anime/the-elusive-samurai-season-2"
+    },
+    {
+      "anilistId": 190143,
+      "slug": "agents-of-the-four-seasons-dance-of-spring",
+      "title": {
+        "english": "Agents of the Four Seasons: Dance of Spring",
+        "romaji": "Shunkashuutou Daikousha: Haru no Mai",
+        "native": null,
+        "userPreferred": "Agents of the Four Seasons: Dance of Spring"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 14,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/dlWRXxIuTLC5zd44itmWuXQp89v.jpg",
+      "url": "https://aniabyss.xyz/anime/agents-of-the-four-seasons-dance-of-spring"
+    },
+    {
+      "anilistId": 199547,
+      "slug": "marriagetoxin",
+      "title": {
+        "english": "MARRIAGETOXIN",
+        "romaji": "MARRIAGETOXIN",
+        "native": null,
+        "userPreferred": "MARRIAGETOXIN"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/2b1akkaoutSo3xbykjAKnEb92Rs.jpg",
+      "url": "https://aniabyss.xyz/anime/marriagetoxin"
+    },
+    {
+      "anilistId": 209872,
+      "slug": "ranma12-2024-season-3",
+      "title": {
+        "english": "Ranma1/2 (2024) Season 3",
+        "romaji": "Ranma 1/2 (2024) 3rd Season",
+        "native": null,
+        "userPreferred": "Ranma1/2 (2024) Season 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 76,
+      "coverImage": "https://image.tmdb.org/t/p/w342/dh4un5SSA1i3yjMeJgH3xhT68hh.jpg",
+      "url": "https://aniabyss.xyz/anime/ranma12-2024-season-3"
+    },
+    {
+      "anilistId": 205909,
+      "slug": "firefly-wedding",
+      "title": {
+        "english": "Firefly Wedding",
+        "romaji": "Hotaru no Yomeiri",
+        "native": "ホタルの嫁入り",
+        "userPreferred": "Firefly Wedding"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 75,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205909-DM0fAzNQulod.jpg",
+      "url": "https://aniabyss.xyz/anime/firefly-wedding"
+    },
+    {
+      "anilistId": 207329,
+      "slug": "the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life",
+      "title": {
+        "english": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+        "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+        "native": null,
+        "userPreferred": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 75,
+      "coverImage": "https://image.tmdb.org/t/p/w342/rncb111IIBmIIO9I9ENW0Xc8mca.jpg",
+      "url": "https://aniabyss.xyz/anime/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life"
+    },
+    {
+      "anilistId": 212888,
+      "slug": "overgeared",
+      "title": {
+        "english": "Overgeared",
+        "romaji": "Tempal: Item no Chikara",
+        "native": null,
+        "userPreferred": "Overgeared"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "ONA",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 75,
+      "coverImage": "https://image.tmdb.org/t/p/w342/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
+      "url": "https://aniabyss.xyz/anime/overgeared"
+    },
+    {
+      "anilistId": 57217,
+      "slug": "the-magical-girl-and-the-evil-lieutenant-used-to-be-archenemies",
+      "title": {
+        "english": "The Magical Girl and the Evil Lieutenant Used to Be Archenemies",
+        "romaji": "Katsute Mahou Shoujo to Aku wa Tekitai shiteita.",
+        "native": null,
+        "userPreferred": "The Magical Girl and the Evil Lieutenant Used to Be Archenemies"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 75,
+      "coverImage": "https://image.tmdb.org/t/p/w342/grYmorVfLV2D2tYJBuBpRZ8n9Pq.jpg",
+      "url": "https://aniabyss.xyz/anime/the-magical-girl-and-the-evil-lieutenant-used-to-be-archenemies"
+    },
+    {
+      "anilistId": 131548,
+      "slug": "akebis-sailor-uniform",
+      "title": {
+        "english": "Akebi’s Sailor Uniform",
+        "romaji": "Akebi-chan no Sailor Fuku",
+        "native": null,
+        "userPreferred": "Akebi’s Sailor Uniform"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 75,
+      "coverImage": "https://image.tmdb.org/t/p/w342/kGMOxl3o9QNeRzAvmeDJaaxLrtV.jpg",
+      "url": "https://aniabyss.xyz/anime/akebis-sailor-uniform"
+    },
+    {
+      "anilistId": 156067,
+      "slug": "campfire-cooking-in-another-world-with-my-absurd-skill",
+      "title": {
+        "english": "Campfire Cooking in Another World with my Absurd Skill",
+        "romaji": "Tondemo Skill de Isekai Hourou Meshi",
+        "native": null,
+        "userPreferred": "Campfire Cooking in Another World with my Absurd Skill"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 75,
+      "coverImage": "https://image.tmdb.org/t/p/w342/cXc3yiQ5RrimzfucovjO83RTrnq.jpg",
+      "url": "https://aniabyss.xyz/anime/campfire-cooking-in-another-world-with-my-absurd-skill"
+    },
+    {
+      "anilistId": 163146,
+      "slug": "blue-lock-season-2",
+      "title": {
+        "english": "BLUE LOCK Season 2",
+        "romaji": "Blue Lock VS. U-20 JAPAN",
+        "native": null,
+        "userPreferred": "BLUE LOCK Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 14,
+      "status": "FINISHED",
+      "averageScore": 75,
+      "coverImage": "https://image.tmdb.org/t/p/w342/afd3NnnNQuqUFyKYvQxXIfCHm2l.jpg",
+      "url": "https://aniabyss.xyz/anime/blue-lock-season-2"
+    },
+    {
+      "anilistId": 170083,
+      "slug": "dragon-ball-daima",
+      "title": {
+        "english": "Dragon Ball DAIMA",
+        "romaji": "Dragon Ball DAIMA",
+        "native": null,
+        "userPreferred": "Dragon Ball DAIMA"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 20,
+      "status": "FINISHED",
+      "averageScore": 75,
+      "coverImage": "https://image.tmdb.org/t/p/w342/lMULbSFZNXUC87MqOZQ4SSV9DXI.jpg",
+      "url": "https://aniabyss.xyz/anime/dragon-ball-daima"
+    },
+    {
+      "anilistId": 57362,
+      "slug": "nina-the-starry-bride",
+      "title": {
+        "english": "Nina the Starry Bride",
+        "romaji": "Hoshifuru Oukoku no Nina",
+        "native": null,
+        "userPreferred": "Nina the Starry Bride"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 74,
+      "coverImage": "https://image.tmdb.org/t/p/w342/goE7QiiaRkzVLnwaODRNKarWljv.jpg",
+      "url": "https://aniabyss.xyz/anime/nina-the-starry-bride"
+    },
+    {
+      "anilistId": 97668,
+      "slug": "one-punch-man-season-2",
+      "title": {
+        "english": "One-Punch Man Season 2",
+        "romaji": "One Punch Man 2",
+        "native": null,
+        "userPreferred": "One-Punch Man Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 74,
+      "coverImage": "https://image.tmdb.org/t/p/w342/kjTzqlxR3bFtdgMuGtytj8MMtv7.jpg",
+      "url": "https://aniabyss.xyz/anime/one-punch-man-season-2"
+    },
+    {
+      "anilistId": 103303,
+      "slug": "sparks-of-tomorrow",
+      "title": {
+        "english": "Sparks of Tomorrow",
+        "romaji": "Nijusseiki Denki Mokuroku: Eureka Evrika",
+        "native": null,
+        "userPreferred": "Sparks of Tomorrow"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 74,
+      "coverImage": "https://image.tmdb.org/t/p/w342/yDTcX4l5D3OFeYGsQVI5Jqxx1D7.jpg",
+      "url": "https://aniabyss.xyz/anime/sparks-of-tomorrow"
+    },
+    {
+      "anilistId": 115230,
+      "slug": "tower-of-god",
+      "title": {
+        "english": "Tower of God",
+        "romaji": "Kami no Tou: Tower of God",
+        "native": null,
+        "userPreferred": "Tower of God"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 74,
+      "coverImage": "https://image.tmdb.org/t/p/w342/QjRpCsnDUUnqp3LgLeJYMmCN94.jpg",
+      "url": "https://aniabyss.xyz/anime/tower-of-god"
+    },
+    {
+      "anilistId": 116566,
+      "slug": "akudama-drive",
+      "title": {
+        "english": "Akudama Drive",
+        "romaji": "Akudama Drive",
+        "native": null,
+        "userPreferred": "Akudama Drive"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 74,
+      "coverImage": "https://image.tmdb.org/t/p/w342/1s3fwsH3AjuyzObYHiptiYRgFa.jpg",
+      "url": "https://aniabyss.xyz/anime/akudama-drive"
+    },
+    {
+      "anilistId": 142877,
+      "slug": "rurouni-kenshin-2023",
+      "title": {
+        "english": "Rurouni Kenshin (2023)",
+        "romaji": "Rurouni Kenshin: Meiji Kenkaku Romantan (2023)",
+        "native": null,
+        "userPreferred": "Rurouni Kenshin (2023)"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 74,
+      "coverImage": "https://image.tmdb.org/t/p/w342/zT77Y6iQGmYGBqbhQi0ySD60o9i.jpg",
+      "url": "https://aniabyss.xyz/anime/rurouni-kenshin-2023"
+    },
+    {
+      "anilistId": 143327,
+      "slug": "mf-ghost",
+      "title": {
+        "english": "MF GHOST",
+        "romaji": "MF Ghost",
+        "native": null,
+        "userPreferred": "MF GHOST"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 74,
+      "coverImage": "https://image.tmdb.org/t/p/w342/jqkDWnBDltFCjAdhxCqUWg9GXFB.jpg",
+      "url": "https://aniabyss.xyz/anime/mf-ghost"
+    },
+    {
+      "anilistId": 146493,
+      "slug": "ragna-crimson",
+      "title": {
+        "english": "Ragna Crimson",
+        "romaji": "Ragna Crimson",
+        "native": null,
+        "userPreferred": "Ragna Crimson"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 74,
+      "coverImage": "https://image.tmdb.org/t/p/w342/lLKh7hk3IQuVHkgYKXDymlRtW2s.jpg",
+      "url": "https://aniabyss.xyz/anime/ragna-crimson"
+    },
+    {
+      "anilistId": 150075,
+      "slug": "konosuba-an-explosion-on-this-wonderful-world",
+      "title": {
+        "english": "KONOSUBA -An Explosion on This Wonderful World!",
+        "romaji": "Kono Subarashii Sekai ni Bakuen wo!",
+        "native": null,
+        "userPreferred": "KONOSUBA -An Explosion on This Wonderful World!"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 74,
+      "coverImage": "https://image.tmdb.org/t/p/w342/68rh8l8RaGujTDF6k87yykxixIy.jpg",
+      "url": "https://aniabyss.xyz/anime/konosuba-an-explosion-on-this-wonderful-world"
+    },
+    {
+      "anilistId": 169441,
+      "slug": "my-happy-marriage-season-2",
+      "title": {
+        "english": "My Happy Marriage Season 2",
+        "romaji": "Watashi no Shiawase na Kekkon 2nd Season",
+        "native": null,
+        "userPreferred": "My Happy Marriage Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 16,
+      "status": "FINISHED",
+      "averageScore": 74,
+      "coverImage": "https://a.storyblok.com/f/178900/960x1357/91fb899ddc/my-happy-marriage-special-edition-key-visual.jpg",
+      "url": "https://aniabyss.xyz/anime/my-happy-marriage-season-2"
+    },
+    {
+      "anilistId": 180523,
+      "slug": "a-wild-last-boss-appeared",
+      "title": {
+        "english": "A Wild Last Boss Appeared!",
+        "romaji": "Yasei no Last Boss ga Arawareta!",
+        "native": null,
+        "userPreferred": "A Wild Last Boss Appeared!"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 74,
+      "coverImage": "https://image.tmdb.org/t/p/w342/xh9lu8gDgzwMBiByTRtTsclluZf.jpg",
+      "url": "https://aniabyss.xyz/anime/a-wild-last-boss-appeared"
+    },
+    {
+      "anilistId": 185801,
+      "slug": "let-this-grieving-soul-retire-cour-2",
+      "title": {
+        "english": "Let This Grieving Soul Retire Cour 2",
+        "romaji": "Nageki no Bourei wa Intai Shitai 2",
+        "native": null,
+        "userPreferred": "Let This Grieving Soul Retire Cour 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "ONA",
+      "episodes": 11,
+      "status": "FINISHED",
+      "averageScore": 74,
+      "coverImage": "https://image.tmdb.org/t/p/w342/7JLbsJAAnQRqOqMUUHrJQb8UZjc.jpg",
+      "url": "https://aniabyss.xyz/anime/let-this-grieving-soul-retire-cour-2"
+    },
+    {
+      "anilistId": 204389,
+      "slug": "a-wild-last-boss-appeared-season-2",
+      "title": {
+        "english": "A Wild Last Boss Appeared! Season 2",
+        "romaji": "Yasei no Last Boss ga Arawareta! 2nd Season",
+        "native": null,
+        "userPreferred": "A Wild Last Boss Appeared! Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/n9VMW16dgTPP0UHiSHrY07DZCLh.jpg",
+      "url": "https://aniabyss.xyz/anime/a-wild-last-boss-appeared-season-2"
+    },
+    {
+      "anilistId": 53613,
+      "slug": "dead-mount-death-play",
+      "title": {
+        "english": "Dead Mount Death Play",
+        "romaji": "Dead Mount Death Play",
+        "native": null,
+        "userPreferred": "Dead Mount Death Play"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/oOlg3bPWOKBgy5kgOTVe8pJz4HI.jpg",
+      "url": "https://aniabyss.xyz/anime/dead-mount-death-play"
+    },
+    {
+      "anilistId": 55877,
+      "slug": "a-salad-bowl-of-eccentrics",
+      "title": {
+        "english": "A Salad Bowl of Eccentrics",
+        "romaji": "Henjin no Salad Bowl",
+        "native": null,
+        "userPreferred": "A Salad Bowl of Eccentrics"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/6dumHhfa0BMzjwEZpj9o4uVcGpP.jpg",
+      "url": "https://aniabyss.xyz/anime/a-salad-bowl-of-eccentrics"
+    },
+    {
+      "anilistId": 56228,
+      "slug": "ill-become-a-villainess-who-goes-down-in-history",
+      "title": {
+        "english": "I'll Become a Villainess Who Goes Down in History",
+        "romaji": "Rekishi ni Nokoru Akujo ni Naru zo",
+        "native": null,
+        "userPreferred": "I'll Become a Villainess Who Goes Down in History"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/lTDWs3IjKwiBz00c8bzVmrgLa3A.jpg",
+      "url": "https://aniabyss.xyz/anime/ill-become-a-villainess-who-goes-down-in-history"
+    },
+    {
+      "anilistId": 100977,
+      "slug": "cells-at-work",
+      "title": {
+        "english": "Cells at Work!",
+        "romaji": "Hataraku Saibou",
+        "native": null,
+        "userPreferred": "Cells at Work!"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/sgwwEGvNy7vCJN8IVnl44tuVlMZ.jpg",
+      "url": "https://aniabyss.xyz/anime/cells-at-work"
+    },
+    {
+      "anilistId": 106479,
+      "slug": "bofuri-i-dont-want-to-get-hurt-so-ill-max-out-my-defense",
+      "title": {
+        "english": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
+        "romaji": "Itai no wa Iya nano de Bougyoryoku ni Kyokufuri Shitai to Omoimasu.",
+        "native": null,
+        "userPreferred": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense."
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/fdcMiknnRcmVgWb9wGS9TxE06cG.jpg",
+      "url": "https://aniabyss.xyz/anime/bofuri-i-dont-want-to-get-hurt-so-ill-max-out-my-defense"
+    },
+    {
+      "anilistId": 115844,
+      "slug": "a-record-of-mortals-journey-to-immortality",
+      "title": {
+        "english": "A Record Of Mortal's Journey To Immortality",
+        "romaji": "Fanren Xiu Xian Zhuan",
+        "native": null,
+        "userPreferred": "A Record Of Mortal's Journey To Immortality"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 17,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/rXX12X3Lx7jmlvfUc3glIwJVLCH.jpg",
+      "url": "https://aniabyss.xyz/anime/a-record-of-mortals-journey-to-immortality"
+    },
+    {
+      "anilistId": 117533,
+      "slug": "cells-at-work-code-black",
+      "title": {
+        "english": "Cells at Work! CODE BLACK",
+        "romaji": "Hataraku Saibou BLACK",
+        "native": null,
+        "userPreferred": "Cells at Work! CODE BLACK"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/lZQKzmE3P5CJ9Bj0wK4jMZuengp.jpg",
+      "url": "https://aniabyss.xyz/anime/cells-at-work-code-black"
+    },
+    {
+      "anilistId": 155890,
+      "slug": "bartender-glass-of-god",
+      "title": {
+        "english": "BARTENDER Glass of God",
+        "romaji": "Bartender: Kami no Glass",
+        "native": null,
+        "userPreferred": "BARTENDER Glass of God"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/aefIsbDvm2kDkZGEllkYWoMONrl.jpg",
+      "url": "https://aniabyss.xyz/anime/bartender-glass-of-god"
+    },
+    {
+      "anilistId": 156023,
+      "slug": "an-archdemons-dilemma-how-to-love-your-elf-bride",
+      "title": {
+        "english": "An Archdemon's Dilemma: How to Love Your Elf Bride",
+        "romaji": "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?",
+        "native": null,
+        "userPreferred": "An Archdemon's Dilemma: How to Love Your Elf Bride"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/yrtmTLOnHWJxlqDHNyxm0eUHr1U.jpg",
+      "url": "https://aniabyss.xyz/anime/an-archdemons-dilemma-how-to-love-your-elf-bride"
+    },
+    {
+      "anilistId": 156415,
+      "slug": "i-was-reincarnated-as-the-7th-prince-so-i-can-take-my-time-perfecting-my-magical-ability",
+      "title": {
+        "english": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability",
+        "romaji": "Tensei Shitara Dai Nana Ouji Datta node, Kimamani Majutsu wo Kiwamemasu",
+        "native": null,
+        "userPreferred": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/ruLkQB8i1yazHgO0QCWpyJRRTs9.jpg",
+      "url": "https://aniabyss.xyz/anime/i-was-reincarnated-as-the-7th-prince-so-i-can-take-my-time-perfecting-my-magical-ability"
+    },
+    {
+      "anilistId": 157295,
+      "slug": "my-clueless-first-friend",
+      "title": {
+        "english": "My Clueless First Friend",
+        "romaji": "Jijou wo Shiranai Tenkousei ga Guigui Kuru.",
+        "native": null,
+        "userPreferred": "My Clueless First Friend"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/vgUQaunqSLmTtU38VmRntz8aVsN.jpg",
+      "url": "https://aniabyss.xyz/anime/my-clueless-first-friend"
+    },
+    {
+      "anilistId": 164172,
+      "slug": "tying-the-knot-with-an-amagami-sister",
+      "title": {
+        "english": "Tying the Knot with an Amagami Sister",
+        "romaji": "Amagami-san Chi no Enmusubi",
+        "native": null,
+        "userPreferred": "Tying the Knot with an Amagami Sister"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/werwTXBFyhlhBqDkGQzUaDolHt9.jpg",
+      "url": "https://aniabyss.xyz/anime/tying-the-knot-with-an-amagami-sister"
+    },
+    {
+      "anilistId": 178434,
+      "slug": "as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-season-2",
+      "title": {
+        "english": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 2",
+        "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 2nd Season",
+        "native": null,
+        "userPreferred": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi, English",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/sKrIojHT4uZvOtwNQuMZT7cY30b.jpg",
+      "url": "https://aniabyss.xyz/anime/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-season-2"
+    },
+    {
+      "anilistId": 181447,
+      "slug": "may-i-ask-for-one-final-thing",
+      "title": {
+        "english": "May I Ask for One Final Thing?",
+        "romaji": "Saigo ni Hitotsu dake Onegai Shite mo Yoroshii Deshou ka",
+        "native": null,
+        "userPreferred": "May I Ask for One Final Thing?"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/6WUSl1NP5I66IGiI6n9BwOzZTbY.jpg",
+      "url": "https://aniabyss.xyz/anime/may-i-ask-for-one-final-thing"
+    },
+    {
+      "anilistId": 199066,
+      "slug": "hanaori-san-still-wants-to-fight-in-the-next-life",
+      "title": {
+        "english": "Hanaori-san Still Wants to Fight in the Next Life",
+        "romaji": "Hanaori-san wa Tensei Shite mo Kenka ga Shitai",
+        "native": null,
+        "userPreferred": "Hanaori-san Still Wants to Fight in the Next Life"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 73,
+      "coverImage": "https://image.tmdb.org/t/p/w342/h2JZRLaFXWWhh61vAjqgHXeiZd8.jpg",
+      "url": "https://aniabyss.xyz/anime/hanaori-san-still-wants-to-fight-in-the-next-life"
+    },
+    {
+      "anilistId": 108631,
+      "slug": "cells-at-work",
+      "title": {
+        "english": "Cells at Work!!",
+        "romaji": "Hataraku Saibou!!",
+        "native": null,
+        "userPreferred": "Cells at Work!!"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 8,
+      "status": "FINISHED",
+      "averageScore": 72,
+      "coverImage": "https://image.tmdb.org/t/p/w342/sgwwEGvNy7vCJN8IVnl44tuVlMZ.jpg",
+      "url": "https://aniabyss.xyz/anime/cells-at-work"
+    },
+    {
+      "anilistId": 129898,
+      "slug": "the-worlds-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat",
+      "title": {
+        "english": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+        "romaji": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru",
+        "native": null,
+        "userPreferred": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 72,
+      "coverImage": "https://image.tmdb.org/t/p/w342/iusQCT2pje1Mc8A8LKnW1uZ5BOO.jpg",
+      "url": "https://aniabyss.xyz/anime/the-worlds-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat"
+    },
+    {
+      "anilistId": 152681,
+      "slug": "days-with-my-stepsister",
+      "title": {
+        "english": "Days with My Stepsister",
+        "romaji": "Gimai Seikatsu",
+        "native": null,
+        "userPreferred": "Days with My Stepsister"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 72,
+      "coverImage": "https://image.tmdb.org/t/p/w342/vNeq9t40tzddaZls9YntaHeaVdn.jpg",
+      "url": "https://aniabyss.xyz/anime/days-with-my-stepsister"
+    },
+    {
+      "anilistId": 158539,
+      "slug": "lookism",
+      "title": {
+        "english": "Lookism",
+        "romaji": "Oemojisangjuui",
+        "native": null,
+        "userPreferred": "Lookism"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "ONA",
+      "episodes": 8,
+      "status": "FINISHED",
+      "averageScore": 72,
+      "coverImage": "https://image.tmdb.org/t/p/w342/qkoM63HDuCOSwxGfb0pljrgns9I.jpg",
+      "url": "https://aniabyss.xyz/anime/lookism"
+    },
+    {
+      "anilistId": 169315,
+      "slug": "trillion-game",
+      "title": {
+        "english": "TRILLION GAME",
+        "romaji": "Trillion Game",
+        "native": null,
+        "userPreferred": "TRILLION GAME"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 26,
+      "status": "FINISHED",
+      "averageScore": 72,
+      "coverImage": "https://image.tmdb.org/t/p/w342/pL4nFHx4lChRXLrJzRX0sAl8SfG.jpg",
+      "url": "https://aniabyss.xyz/anime/trillion-game"
+    },
+    {
+      "anilistId": 170019,
+      "slug": "the-angel-next-door-spoils-me-rotten2",
+      "title": {
+        "english": "The Angel Next Door Spoils Me Rotten2",
+        "romaji": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken 2nd Season",
+        "native": null,
+        "userPreferred": "The Angel Next Door Spoils Me Rotten2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 72,
+      "coverImage": "https://image.tmdb.org/t/p/w342/pjNFTabj2mXUGquE8Oj3buPeKvQ.jpg",
+      "url": "https://aniabyss.xyz/anime/the-angel-next-door-spoils-me-rotten2"
+    },
+    {
+      "anilistId": 185756,
+      "slug": "as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-season-3",
+      "title": {
+        "english": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3",
+        "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+        "native": null,
+        "userPreferred": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/aU2WIn1dFejVzoTB94WaAyYbBJD.jpg",
+      "url": "https://aniabyss.xyz/anime/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world-season-3"
+    },
+    {
+      "anilistId": 152677,
+      "slug": "the-detective-is-already-dead-season-2",
+      "title": {
+        "english": "The Detective Is Already Dead Season 2",
+        "romaji": "Tantei wa mou, Shindeiru. Season 2",
+        "native": null,
+        "userPreferred": "The Detective Is Already Dead Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "RELEASING",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/2TzHPMcYksamkeQBSmtfN6dJycD.jpg",
+      "url": "https://aniabyss.xyz/anime/the-detective-is-already-dead-season-2"
+    },
+    {
+      "anilistId": 1686,
+      "slug": "bleach-season-2",
+      "title": {
+        "english": "Bleach Season 2",
+        "romaji": "BLEACH: Season 2",
+        "native": null,
+        "userPreferred": "Bleach Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 58,
+      "status": "FINISHED",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/5iVUUnE2tgBPypACYNobCKHagfV.jpg",
+      "url": "https://aniabyss.xyz/anime/bleach-season-2"
+    },
+    {
+      "anilistId": 101165,
+      "slug": "goblin-slayer",
+      "title": {
+        "english": "GOBLIN SLAYER",
+        "romaji": "Goblin Slayer",
+        "native": null,
+        "userPreferred": "GOBLIN SLAYER"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/x8ZQyxAFjz9jtCGivbOMYUC4Tp3.jpg",
+      "url": "https://aniabyss.xyz/anime/goblin-slayer"
+    },
+    {
+      "anilistId": 114043,
+      "slug": "food-wars-the-fifth-plate",
+      "title": {
+        "english": "Food Wars! The Fifth Plate",
+        "romaji": "Shokugeki no Souma: Gou no Sara",
+        "native": null,
+        "userPreferred": "Food Wars! The Fifth Plate"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/eAQHqcJXP0FBzXvQkIV5g5ZueZb.jpg",
+      "url": "https://aniabyss.xyz/anime/food-wars-the-fifth-plate"
+    },
+    {
+      "anilistId": 116867,
+      "slug": "bofuri-i-dont-want-to-get-hurt-so-ill-max-out-my-defense-season-2",
+      "title": {
+        "english": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense. Season 2",
+        "romaji": "Itai no wa Iya nano de Bougyoryoku ni Kyokufuri Shitai to Omoimasu. 2",
+        "native": null,
+        "userPreferred": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense. Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/dVNWrFtyIBX9SkCNbUShHvbnnTI.jpg",
+      "url": "https://aniabyss.xyz/anime/bofuri-i-dont-want-to-get-hurt-so-ill-max-out-my-defense-season-2"
+    },
+    {
+      "anilistId": 138459,
+      "slug": "heroines-run-the-show",
+      "title": {
+        "english": "Heroines Run the Show",
+        "romaji": "Heroine Tarumono!: Kiraware Heroine to Naisho no Oshigoto",
+        "native": null,
+        "userPreferred": "Heroines Run the Show"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/A5OlJA472GSc2S05bzAMaTw1o9w.jpg",
+      "url": "https://aniabyss.xyz/anime/heroines-run-the-show"
+    },
+    {
+      "anilistId": 142074,
+      "slug": "trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs",
+      "title": {
+        "english": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
+        "romaji": "Otomege Sekai wa Mob ni Kibishii Sekai desu",
+        "native": null,
+        "userPreferred": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/r8BjELAxhiddM0xc3tdj3ID8VMO.jpg",
+      "url": "https://aniabyss.xyz/anime/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs"
+    },
+    {
+      "anilistId": 152137,
+      "slug": "no-longer-allowed-in-another-world",
+      "title": {
+        "english": "No Longer Allowed in Another World",
+        "romaji": "Isekai Shikkaku",
+        "native": null,
+        "userPreferred": "No Longer Allowed in Another World"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/mKOeQuH7BRrd6Fu4Exx2r0rJF5b.jpg",
+      "url": "https://aniabyss.xyz/anime/no-longer-allowed-in-another-world"
+    },
+    {
+      "anilistId": 163076,
+      "slug": "villainess-level-99-i-may-be-the-hidden-boss-but-im-not-the-demon-lord",
+      "title": {
+        "english": "Villainess Level 99: I May Be the Hidden Boss but I'm Not the Demon Lord",
+        "romaji": "Akuyaku Reijou Level 99: Watashi wa Ura Boss desu ga Maou de wa Arimasen",
+        "native": null,
+        "userPreferred": "Villainess Level 99: I May Be the Hidden Boss but I'm Not the Demon Lord"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/45KqPcfk6qrxl5XF7z9Wwtvo0vw.jpg",
+      "url": "https://aniabyss.xyz/anime/villainess-level-99-i-may-be-the-hidden-boss-but-im-not-the-demon-lord"
+    },
+    {
+      "anilistId": 164702,
+      "slug": "as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world",
+      "title": {
+        "english": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
+        "romaji": "Tensei Kizoku, Kantei Skill de Nariagaru",
+        "native": null,
+        "userPreferred": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi, English",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/jsugIfxS7mg7G254ZOi6b4jDIgM.jpg",
+      "url": "https://aniabyss.xyz/anime/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world"
+    },
+    {
+      "anilistId": 174653,
+      "slug": "viral-hit",
+      "title": {
+        "english": "Viral Hit",
+        "romaji": "Kenka Dokugaku",
+        "native": null,
+        "userPreferred": "Viral Hit"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/1kZBsmNYgjRxFPBfrFxkQGwS7xX.jpg",
+      "url": "https://aniabyss.xyz/anime/viral-hit"
+    },
+    {
+      "anilistId": 207141,
+      "slug": "chainsmoker-cat",
+      "title": {
+        "english": "Chainsmoker Cat",
+        "romaji": "Yani Neko",
+        "native": null,
+        "userPreferred": "Chainsmoker Cat"
+      },
+      "dubType": "Hindi Dubbed,",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/kqeKlSd7o9BCbTraZsDnksRSfxm.jpg",
+      "url": "https://aniabyss.xyz/anime/chainsmoker-cat"
+    },
+    {
+      "anilistId": 208352,
+      "slug": "dandelion",
+      "title": {
+        "english": "Dandelion",
+        "romaji": "Dandelion",
+        "native": null,
+        "userPreferred": "Dandelion"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 7,
+      "status": "FINISHED",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/r5Cq5wax0sQ1ModcZXWKyXF1xpy.jpg",
+      "url": "https://aniabyss.xyz/anime/dandelion"
+    },
+    {
+      "anilistId": 209669,
+      "slug": "hana-kimi-season-2",
+      "title": {
+        "english": "Hana-Kimi Season 2",
+        "romaji": "Hanazakari no Kimitachi e 2nd Season",
+        "native": null,
+        "userPreferred": "Hana-Kimi Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 71,
+      "coverImage": "https://image.tmdb.org/t/p/w342/hZU0HRRGm9l4iRpUL98cMUogkge.jpg",
+      "url": "https://aniabyss.xyz/anime/hana-kimi-season-2"
+    },
+    {
+      "anilistId": 204011,
+      "slug": "psyren",
+      "title": {
+        "english": "PSYREN",
+        "romaji": "PSYЯEN",
+        "native": "PSYREN -サイレン-",
+        "userPreferred": "PSYREN"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 70,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204011-j45RZoqYbdZK.jpg",
+      "url": "https://aniabyss.xyz/anime/psyren"
+    },
+    {
+      "anilistId": 13599,
+      "slug": "roboticsnotes",
+      "title": {
+        "english": "Robotics;Notes",
+        "romaji": "Robotics;Notes",
+        "native": null,
+        "userPreferred": "Robotics;Notes"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 22,
+      "status": "FINISHED",
+      "averageScore": 70,
+      "coverImage": "https://image.tmdb.org/t/p/w342/iRD5fwcKNqCuu7q6LqwCZP2iHpc.jpg",
+      "url": "https://aniabyss.xyz/anime/roboticsnotes"
+    },
+    {
+      "anilistId": 112323,
+      "slug": "arifureta-from-commonplace-to-worlds-strongest-season-2",
+      "title": {
+        "english": "Arifureta: From Commonplace to World's Strongest Season 2",
+        "romaji": "Arifureta Shokugyou de Sekai Saikyou 2nd season",
+        "native": null,
+        "userPreferred": "Arifureta: From Commonplace to World's Strongest Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 70,
+      "coverImage": "https://image.tmdb.org/t/p/w342/3Te6pYJNdh4YyWY1G7ANxNHpedi.jpg",
+      "url": "https://aniabyss.xyz/anime/arifureta-from-commonplace-to-worlds-strongest-season-2"
+    },
+    {
+      "anilistId": 132474,
+      "slug": "skeleton-knight-in-another-world",
+      "title": {
+        "english": "Skeleton Knight in Another World",
+        "romaji": "Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu",
+        "native": null,
+        "userPreferred": "Skeleton Knight in Another World"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 70,
+      "coverImage": "https://image.tmdb.org/t/p/w342/qvL6teyHqTemldh30vioZc4Bzo9.jpg",
+      "url": "https://aniabyss.xyz/anime/skeleton-knight-in-another-world"
+    },
+    {
+      "anilistId": 144553,
+      "slug": "the-reincarnation-of-the-strongest-exorcist-in-another-world",
+      "title": {
+        "english": "The Reincarnation of the Strongest Exorcist in Another World",
+        "romaji": "Saikyou Onmyouji no Isekai Tenseiki",
+        "native": null,
+        "userPreferred": "The Reincarnation of the Strongest Exorcist in Another World"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 70,
+      "coverImage": "https://image.tmdb.org/t/p/w342/AvVe8mmY3FY3CJwbw5sCYubzaTj.jpg",
+      "url": "https://aniabyss.xyz/anime/the-reincarnation-of-the-strongest-exorcist-in-another-world"
+    },
+    {
+      "anilistId": 154473,
+      "slug": "arifureta-from-commonplace-to-worlds-strongest-season-3",
+      "title": {
+        "english": "Arifureta: From Commonplace to World's Strongest Season 3",
+        "romaji": "Arifureta Shokugyou de Sekai Saikyou 3rd season",
+        "native": null,
+        "userPreferred": "Arifureta: From Commonplace to World's Strongest Season 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 16,
+      "status": "FINISHED",
+      "averageScore": 70,
+      "coverImage": "https://image.tmdb.org/t/p/w342/9m9FNUX9P5MFLIG7BD3NaGFLGfN.jpg",
+      "url": "https://aniabyss.xyz/anime/arifureta-from-commonplace-to-worlds-strongest-season-3"
+    },
+    {
+      "anilistId": 155963,
+      "slug": "hokkaido-gals-are-super-adorable",
+      "title": {
+        "english": "Hokkaido Gals Are Super Adorable!",
+        "romaji": "Dosanko Gal wa Namara Menkoi",
+        "native": null,
+        "userPreferred": "Hokkaido Gals Are Super Adorable!"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 70,
+      "coverImage": "https://image.tmdb.org/t/p/w342/5PCVM6o2OvXFrfJXOrlRQGBLB4x.jpg",
+      "url": "https://aniabyss.xyz/anime/hokkaido-gals-are-super-adorable"
+    },
+    {
+      "anilistId": 165790,
+      "slug": "365-days-to-the-wedding",
+      "title": {
+        "english": "365 Days to the Wedding",
+        "romaji": "Kekkon Suru tte, Hontou desu ka",
+        "native": null,
+        "userPreferred": "365 Days to the Wedding"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 70,
+      "coverImage": "https://image.tmdb.org/t/p/w342/lMVkOrMaWEkHZLdPksKGcdi6hJg.jpg",
+      "url": "https://aniabyss.xyz/anime/365-days-to-the-wedding"
+    },
+    {
+      "anilistId": 177476,
+      "slug": "yaiba-samurai-legend",
+      "title": {
+        "english": "YAIBA: Samurai Legend",
+        "romaji": "Shin Samurai-den YAIBA",
+        "native": null,
+        "userPreferred": "YAIBA: Samurai Legend"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 70,
+      "coverImage": "https://image.tmdb.org/t/p/w342/cxD3FQP4hDU5hSABwdQCvGrrnz6.jpg",
+      "url": "https://aniabyss.xyz/anime/yaiba-samurai-legend"
+    },
+    {
+      "anilistId": 99423,
+      "slug": "darling-in-the-franxx",
+      "title": {
+        "english": "DARLING in the FRANXX",
+        "romaji": "Darling in the Franxx",
+        "native": null,
+        "userPreferred": "DARLING in the FRANXX"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 69,
+      "coverImage": "https://image.tmdb.org/t/p/w342/m6R8gI3brohD6izeVCXFmuGeV2m.jpg",
+      "url": "https://aniabyss.xyz/anime/darling-in-the-franxx"
+    },
+    {
+      "anilistId": 116006,
+      "slug": "the-god-of-high-school",
+      "title": {
+        "english": "The God of High School",
+        "romaji": "THE GOD OF HIGH SCHOOL",
+        "native": null,
+        "userPreferred": "The God of High School"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 69,
+      "coverImage": "https://image.tmdb.org/t/p/w342/lfa79lR34s6eyNkKjqC76uQEihh.jpg",
+      "url": "https://aniabyss.xyz/anime/the-god-of-high-school"
+    },
+    {
+      "anilistId": 159309,
+      "slug": "trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs-season-2",
+      "title": {
+        "english": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs Season 2",
+        "romaji": "Otomege Sekai wa Mob ni Kibishii Sekai desu 2",
+        "native": null,
+        "userPreferred": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 69,
+      "coverImage": "https://image.tmdb.org/t/p/w342/xgRsfKkVmxt2wKVr8923fJZW9qW.jpg",
+      "url": "https://aniabyss.xyz/anime/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs-season-2"
+    },
+    {
+      "anilistId": 172190,
+      "slug": "you-are-ms-servant",
+      "title": {
+        "english": "You are Ms. Servant",
+        "romaji": "Kimi wa Meido-sama.",
+        "native": null,
+        "userPreferred": "You are Ms. Servant"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 69,
+      "coverImage": "https://image.tmdb.org/t/p/w342/eyFOI6GkIN9JI1qaGLpEkrRlXdc.jpg",
+      "url": "https://aniabyss.xyz/anime/you-are-ms-servant"
+    },
+    {
+      "anilistId": 174802,
+      "slug": "the-shiunji-family-children",
+      "title": {
+        "english": "The Shiunji Family Children",
+        "romaji": "Shiunji-ke no Kodomotachi",
+        "native": null,
+        "userPreferred": "The Shiunji Family Children"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 69,
+      "coverImage": "https://image.tmdb.org/t/p/w342/tvhXMejlXyOUo24we09pXSgKw5j.jpg",
+      "url": "https://aniabyss.xyz/anime/the-shiunji-family-children"
+    },
+    {
+      "anilistId": 175019,
+      "slug": "let-this-grieving-soul-retire",
+      "title": {
+        "english": "Let This Grieving Soul Retire",
+        "romaji": "Nageki no Bourei wa Intai Shitai",
+        "native": null,
+        "userPreferred": "Let This Grieving Soul Retire"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi, English",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 69,
+      "coverImage": "https://image.tmdb.org/t/p/w342/egViTAdBqUyUFI2sIBsGbnH5Sun.jpg",
+      "url": "https://aniabyss.xyz/anime/let-this-grieving-soul-retire"
+    },
+    {
+      "anilistId": 176642,
+      "slug": "ameku-md-doctor-detective",
+      "title": {
+        "english": "Ameku M.D.: Doctor Detective",
+        "romaji": "Ameku Takao no Suiri Karte",
+        "native": null,
+        "userPreferred": "Ameku M.D.: Doctor Detective"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 69,
+      "coverImage": "https://image.tmdb.org/t/p/w342/ukyIdEgqRKfovtFm9NzUfrIdm8y.jpg",
+      "url": "https://aniabyss.xyz/anime/ameku-md-doctor-detective"
+    },
+    {
+      "anilistId": 177580,
+      "slug": "hana-kimi",
+      "title": {
+        "english": "Hana-Kimi",
+        "romaji": "Hanazakari no Kimitachi e",
+        "native": null,
+        "userPreferred": "Hana-Kimi"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 69,
+      "coverImage": "https://image.tmdb.org/t/p/w342/hZU0HRRGm9l4iRpUL98cMUogkge.jpg",
+      "url": "https://aniabyss.xyz/anime/hana-kimi"
+    },
+    {
+      "anilistId": 184279,
+      "slug": "catch-me-at-the-ballpark",
+      "title": {
+        "english": "Catch Me at the Ballpark!",
+        "romaji": "Ballpark de Tsukamaete!",
+        "native": null,
+        "userPreferred": "Catch Me at the Ballpark!"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 69,
+      "coverImage": "https://image.tmdb.org/t/p/w342/jgfrsJiFJCOCRWD5OnKbKpTw92E.jpg",
+      "url": "https://aniabyss.xyz/anime/catch-me-at-the-ballpark"
+    },
+    {
+      "anilistId": 186161,
+      "slug": "with-you-our-love-will-make-it-through",
+      "title": {
+        "english": "With You, Our Love Will Make It Through",
+        "romaji": "Kimi to Koete Koi ni Naru",
+        "native": null,
+        "userPreferred": "With You, Our Love Will Make It Through"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 69,
+      "coverImage": "https://image.tmdb.org/t/p/w342/uQb3NkDWEXQ9m1w49PzEy04uFn1.jpg",
+      "url": "https://aniabyss.xyz/anime/with-you-our-love-will-make-it-through"
+    },
+    {
+      "anilistId": 187538,
+      "slug": "black-torch",
+      "title": {
+        "english": "BLACK TORCH",
+        "romaji": "BLACK TORCH",
+        "native": null,
+        "userPreferred": "BLACK TORCH"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 69,
+      "coverImage": "https://image.tmdb.org/t/p/w342/fkZ19fifxAOAxbE2ZJvXGVvDDGs.jpg",
+      "url": "https://aniabyss.xyz/anime/black-torch"
+    },
+    {
+      "anilistId": 59265,
+      "slug": "magic-maker-how-to-make-magic-in-another-world",
+      "title": {
+        "english": "Magic Maker: How to Make Magic in Another World",
+        "romaji": "Magic Maker: Isekai Mahou no Tsukurikata",
+        "native": null,
+        "userPreferred": "Magic Maker: How to Make Magic in Another World"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 68,
+      "coverImage": "https://image.tmdb.org/t/p/w342/wKe1FmUAcSukpfEn5s6747pBwLD.jpg",
+      "url": "https://aniabyss.xyz/anime/magic-maker-how-to-make-magic-in-another-world"
+    },
+    {
+      "anilistId": 126213,
+      "slug": "banished-from-the-heros-party-i-decided-to-live-a-quiet-life-in-the-countryside",
+      "title": {
+        "english": "Banished from the Hero’s Party, I Decided to Live a Quiet Life in the Countryside",
+        "romaji": "Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni shimashita",
+        "native": "真の仲間じゃないと勇者のパーティーを追い出されたので、辺境でスローライフすることにしました",
+        "userPreferred": "Banished from the Hero’s Party, I Decided to Live a Quiet Life in the Countryside"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 68,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx126213-cXF3hsCcOipI.jpg",
+      "url": "https://aniabyss.xyz/anime/banished-from-the-heros-party-i-decided-to-live-a-quiet-life-in-the-countryside"
+    },
+    {
+      "anilistId": 148080,
+      "slug": "my-oni-girl",
+      "title": {
+        "english": "My Oni Girl",
+        "romaji": "Suki demo Kirai na Amanojaku",
+        "native": null,
+        "userPreferred": "My Oni Girl"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "MOVIE",
+      "episodes": 1,
+      "status": "FINISHED",
+      "averageScore": 68,
+      "coverImage": "https://image.tmdb.org/t/p/w342/k69kkwsipkPn7Nzq488kHGQTPo.jpg",
+      "url": "https://aniabyss.xyz/anime/my-oni-girl"
+    },
+    {
+      "anilistId": 184356,
+      "slug": "tomb-raider-king",
+      "title": {
+        "english": "Tomb Raider King",
+        "romaji": "Dogul Wang",
+        "native": null,
+        "userPreferred": "Tomb Raider King"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 68,
+      "coverImage": "https://image.tmdb.org/t/p/w342/xDW6cor12UD0b2IqboQWnrIn0UO.jpg",
+      "url": "https://aniabyss.xyz/anime/tomb-raider-king"
+    },
+    {
+      "anilistId": 196218,
+      "slug": "the-frontier-lord-begins-with-zero-subjects",
+      "title": {
+        "english": "The Frontier Lord Begins with Zero Subjects",
+        "romaji": "Ryoumin 0-Nin Start no Henkyou Ryoushu-sama",
+        "native": null,
+        "userPreferred": "The Frontier Lord Begins with Zero Subjects"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "ONA",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 68,
+      "coverImage": "https://image.tmdb.org/t/p/w342/vHTHQZy3JhgoVMkbXlOot5gOUzZ.jpg",
+      "url": "https://aniabyss.xyz/anime/the-frontier-lord-begins-with-zero-subjects"
+    },
+    {
+      "anilistId": 212503,
+      "slug": "the-iceblade-sorcerer-shall-rule-the-world-ii",
+      "title": {
+        "english": "The Iceblade Sorcerer Shall Rule the World II",
+        "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu II",
+        "native": null,
+        "userPreferred": "The Iceblade Sorcerer Shall Rule the World II"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 67,
+      "coverImage": "https://image.tmdb.org/t/p/w342/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg",
+      "url": "https://aniabyss.xyz/anime/the-iceblade-sorcerer-shall-rule-the-world-ii"
+    },
+    {
+      "anilistId": 200455,
+      "slug": "even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fianc",
+      "title": {
+        "english": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
+        "romaji": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+        "native": null,
+        "userPreferred": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 67,
+      "coverImage": "https://image.tmdb.org/t/p/w342/deFPIrhtwbVp1juu0b5Vi94DVLN.jpg",
+      "url": "https://aniabyss.xyz/anime/even-though-im-a-super-timid-noble-girl-i-accepted-the-bet-from-my-cunning-fianc"
+    },
+    {
+      "anilistId": 20850,
+      "slug": "tokyo-ghoul-a",
+      "title": {
+        "english": "Tokyo Ghoul √A",
+        "romaji": "Tokyo Ghoul √A",
+        "native": null,
+        "userPreferred": "Tokyo Ghoul √A"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 67,
+      "coverImage": "https://image.tmdb.org/t/p/w342/54V1d4tNExpg7FlP8UcdMMTO2eD.jpg",
+      "url": "https://aniabyss.xyz/anime/tokyo-ghoul-a"
+    },
+    {
+      "anilistId": 130706,
+      "slug": "akuma-kun",
+      "title": {
+        "english": "Akuma Kun",
+        "romaji": "Akuma-kun (ONA)",
+        "native": null,
+        "userPreferred": "Akuma Kun"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 67,
+      "coverImage": "https://image.tmdb.org/t/p/w342/zPPYeLhEFbZjImIvGcfvZEIBFQl.jpg",
+      "url": "https://aniabyss.xyz/anime/akuma-kun"
+    },
+    {
+      "anilistId": 132052,
+      "slug": "a-couple-of-cuckoos",
+      "title": {
+        "english": "A Couple of Cuckoos",
+        "romaji": "Kakkou no Iinazuke",
+        "native": null,
+        "userPreferred": "A Couple of Cuckoos"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 67,
+      "coverImage": "https://image.tmdb.org/t/p/w342/qamPyOJqKQUlVyChKv16D0z2Hhy.jpg",
+      "url": "https://aniabyss.xyz/anime/a-couple-of-cuckoos"
+    },
+    {
+      "anilistId": 154745,
+      "slug": "rent-a-girlfriend-season-3",
+      "title": {
+        "english": "Rent-a-Girlfriend Season 3",
+        "romaji": "Kanojo, Okarishimasu 3rd Season",
+        "native": null,
+        "userPreferred": "Rent-a-Girlfriend Season 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 67,
+      "coverImage": "https://image.tmdb.org/t/p/w342/kZXZZNCV6LvFTxfAA9HBwCwKZEz.jpg",
+      "url": "https://aniabyss.xyz/anime/rent-a-girlfriend-season-3"
+    },
+    {
+      "anilistId": 156039,
+      "slug": "berserk-of-gluttony",
+      "title": {
+        "english": "Berserk of Gluttony",
+        "romaji": "Boushoku no Berserk",
+        "native": null,
+        "userPreferred": "Berserk of Gluttony"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 67,
+      "coverImage": "https://image.tmdb.org/t/p/w342/zHGYM1okHkFRlqFcTCkIHDyaW98.jpg",
+      "url": "https://aniabyss.xyz/anime/berserk-of-gluttony"
+    },
+    {
+      "anilistId": 178462,
+      "slug": "im-getting-married-to-a-girl-i-hate-in-my-class",
+      "title": {
+        "english": "I'm Getting Married to a Girl I Hate in My Class",
+        "romaji": "Class no Daikirai na Joshi to Kekkon Suru Koto ni Natta.",
+        "native": null,
+        "userPreferred": "I'm Getting Married to a Girl I Hate in My Class"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 67,
+      "coverImage": "https://image.tmdb.org/t/p/w342/k0Yb8KjspVjNlmvHNgqRRbhZ6LA.jpg",
+      "url": "https://aniabyss.xyz/anime/im-getting-married-to-a-girl-i-hate-in-my-class"
+    },
+    {
+      "anilistId": 179828,
+      "slug": "a-couple-of-cuckoos-season-2",
+      "title": {
+        "english": "A Couple of Cuckoos Season 2",
+        "romaji": "Kakkou no Iinazuke Season 2",
+        "native": null,
+        "userPreferred": "A Couple of Cuckoos Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 67,
+      "coverImage": "https://image.tmdb.org/t/p/w342/gapRvX9IaNvBIPXecgMEd5dUoEe.jpg",
+      "url": "https://aniabyss.xyz/anime/a-couple-of-cuckoos-season-2"
+    },
+    {
+      "anilistId": 179992,
+      "slug": "mechanical-marie",
+      "title": {
+        "english": "Mechanical Marie",
+        "romaji": "Kikaijikake no Marie",
+        "native": null,
+        "userPreferred": "Mechanical Marie"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 67,
+      "coverImage": "https://image.tmdb.org/t/p/w342/eRCbtSzXrMes0oiOhefuCpGsTHx.jpg",
+      "url": "https://aniabyss.xyz/anime/mechanical-marie"
+    },
+    {
+      "anilistId": 21857,
+      "slug": "masamune-kuns-revenge",
+      "title": {
+        "english": "Masamune-kun's Revenge",
+        "romaji": "Masamune-kun no Revenge",
+        "native": "政宗くんのリベンジ",
+        "userPreferred": "Masamune-kun's Revenge"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 66,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx21857-haPDVD7DKDpg.jpg",
+      "url": "https://aniabyss.xyz/anime/masamune-kuns-revenge"
+    },
+    {
+      "anilistId": 150077,
+      "slug": "paradox-live-the-animation",
+      "title": {
+        "english": "Paradox Live THE ANIMATION",
+        "romaji": "Paradox Live THE ANIMATION",
+        "native": null,
+        "userPreferred": "Paradox Live THE ANIMATION"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 66,
+      "coverImage": "https://image.tmdb.org/t/p/w342/tlPG08mmtFPb6K0PpymddXvuzzt.jpg",
+      "url": "https://aniabyss.xyz/anime/paradox-live-the-animation"
+    },
+    {
+      "anilistId": 153406,
+      "slug": "tower-of-god-season-2",
+      "title": {
+        "english": "Tower of God Season 2",
+        "romaji": "Kami no Tou: Tower of God 2nd Season",
+        "native": null,
+        "userPreferred": "Tower of God Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 26,
+      "status": "FINISHED",
+      "averageScore": 66,
+      "coverImage": "https://image.tmdb.org/t/p/w342/9QXO4C0AwAuBa15nuDLZU2MyktB.jpg",
+      "url": "https://aniabyss.xyz/anime/tower-of-god-season-2"
+    },
+    {
+      "anilistId": 165855,
+      "slug": "a-condition-called-love",
+      "title": {
+        "english": "A Condition Called Love",
+        "romaji": "Hananoi-kun to Koi no Yamai",
+        "native": null,
+        "userPreferred": "A Condition Called Love"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 66,
+      "coverImage": "https://image.tmdb.org/t/p/w342/aaYPPivWuebwIKQvFYuWkp9m0q5.jpg",
+      "url": "https://aniabyss.xyz/anime/a-condition-called-love"
+    },
+    {
+      "anilistId": 177506,
+      "slug": "possibly-the-greatest-alchemist-of-all-time",
+      "title": {
+        "english": "Possibly the Greatest Alchemist of All Time",
+        "romaji": "Izure Saikyou no Renkinjutsushi?",
+        "native": null,
+        "userPreferred": "Possibly the Greatest Alchemist of All Time"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 66,
+      "coverImage": "https://image.tmdb.org/t/p/w342/pnn9mu4QI4Wb1o6Nke0D1CXIeCD.jpg",
+      "url": "https://aniabyss.xyz/anime/possibly-the-greatest-alchemist-of-all-time"
+    },
+    {
+      "anilistId": 186794,
+      "slug": "my-status-as-an-assassin-obviously-exceeds-the-heros",
+      "title": {
+        "english": "My Status as an Assassin Obviously Exceeds the Hero’s",
+        "romaji": "Ansatsusha de Aru Ore no Status ga Yuusha yori mo Akiraka ni Tsuyoi no da ga",
+        "native": null,
+        "userPreferred": "My Status as an Assassin Obviously Exceeds the Hero’s"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 66,
+      "coverImage": "https://image.tmdb.org/t/p/w342/oQk3aXYEa4TMd9rAYgzDpAYTU8P.jpg",
+      "url": "https://aniabyss.xyz/anime/my-status-as-an-assassin-obviously-exceeds-the-heros"
+    },
+    {
+      "anilistId": 211308,
+      "slug": "the-ribbon-hero",
+      "title": {
+        "english": "THE RIBBON HERO",
+        "romaji": "THE RIBBON HERO",
+        "native": null,
+        "userPreferred": "THE RIBBON HERO"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "MOVIE",
+      "episodes": 1,
+      "status": "FINISHED",
+      "averageScore": 66,
+      "coverImage": "https://image.tmdb.org/t/p/w342/nUCkV0iODxbULZQ5vRN1sDjPrpk.jpg",
+      "url": "https://aniabyss.xyz/anime/the-ribbon-hero"
+    },
+    {
+      "anilistId": 395,
+      "slug": "gantz-second-stage",
+      "title": {
+        "english": "Gantz: Second Stage",
+        "romaji": "GANTZ 2",
+        "native": null,
+        "userPreferred": "Gantz: Second Stage"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 65,
+      "coverImage": "https://image.tmdb.org/t/p/w342/40dJI2duwvCihYSri0Ongf7RDn2.jpg",
+      "url": "https://aniabyss.xyz/anime/gantz-second-stage"
+    },
+    {
+      "anilistId": 56690,
+      "slug": "remonster",
+      "title": {
+        "english": "Re:Monster",
+        "romaji": "Re:Monster",
+        "native": null,
+        "userPreferred": "Re:Monster"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 65,
+      "coverImage": "https://image.tmdb.org/t/p/w342/AmFrA0jX0p9twH1IKfxcGWVz2X3.jpg",
+      "url": "https://aniabyss.xyz/anime/remonster"
+    },
+    {
+      "anilistId": 100668,
+      "slug": "arifureta-from-commonplace-to-worlds-strongest",
+      "title": {
+        "english": "Arifureta: From Commonplace to World's Strongest",
+        "romaji": "Arifureta Shokugyou de Sekai Saikyou",
+        "native": null,
+        "userPreferred": "Arifureta: From Commonplace to World's Strongest"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 65,
+      "coverImage": "https://image.tmdb.org/t/p/w342/kB9tdE00Z5zWIJQux1jiYvRyPIC.jpg",
+      "url": "https://aniabyss.xyz/anime/arifureta-from-commonplace-to-worlds-strongest"
+    },
+    {
+      "anilistId": 113813,
+      "slug": "rent-a-girlfriend",
+      "title": {
+        "english": "Rent-a-Girlfriend",
+        "romaji": "Kanojo, Okarishimasu",
+        "native": null,
+        "userPreferred": "Rent-a-Girlfriend"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 65,
+      "coverImage": "https://image.tmdb.org/t/p/w342/bpU95R9k3N1PAGW6edXuHA5HECi.jpg",
+      "url": "https://aniabyss.xyz/anime/rent-a-girlfriend"
+    },
+    {
+      "anilistId": 155838,
+      "slug": "new-saga",
+      "title": {
+        "english": "New Saga",
+        "romaji": "Tsuyokute New Saga",
+        "native": null,
+        "userPreferred": "New Saga"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 65,
+      "coverImage": "https://image.tmdb.org/t/p/w342/dmZ74VyWi3I8ZqJ1m3Fmcc1etgp.jpg",
+      "url": "https://aniabyss.xyz/anime/new-saga"
+    },
+    {
+      "anilistId": 161992,
+      "slug": "i-shall-survive-using-potions",
+      "title": {
+        "english": "I Shall Survive Using Potions!",
+        "romaji": "Potion-danomi de Ikinobimasu!",
+        "native": null,
+        "userPreferred": "I Shall Survive Using Potions!"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 65,
+      "coverImage": "https://image.tmdb.org/t/p/w342/rXejTl7hZEqHEUvPFI9WBZ9B0uQ.jpg",
+      "url": "https://aniabyss.xyz/anime/i-shall-survive-using-potions"
+    },
+    {
+      "anilistId": 180052,
+      "slug": "the-red-ranger-becomes-an-adventurer-in-another-world",
+      "title": {
+        "english": "The Red Ranger Becomes an Adventurer in Another World",
+        "romaji": "Sentai Red Isekai de Boukensha ni Naru",
+        "native": null,
+        "userPreferred": "The Red Ranger Becomes an Adventurer in Another World"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 65,
+      "coverImage": "https://image.tmdb.org/t/p/w342/ZkvF2ASZD3gLDnn2ZJ7L7RGSBc.jpg",
+      "url": "https://aniabyss.xyz/anime/the-red-ranger-becomes-an-adventurer-in-another-world"
+    },
+    {
+      "anilistId": 180812,
+      "slug": "i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths",
+      "title": {
+        "english": "I Left My A-Rank Party to Help My Former Students Reach the Dungeon Depths!",
+        "romaji": "A-Rank Party wo Ridatsu Shita Ore wa, Moto Oshiegotachi to Meikyuu Shinbu wo Mezasu.",
+        "native": null,
+        "userPreferred": "I Left My A-Rank Party to Help My Former Students Reach the Dungeon Depths!"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 65,
+      "coverImage": "https://image.tmdb.org/t/p/w342/I0AU52dvJzQptvbmWfVnVBgm75.jpg",
+      "url": "https://aniabyss.xyz/anime/i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths"
+    },
+    {
+      "anilistId": 182060,
+      "slug": "the-gorilla-gods-go-to-girl",
+      "title": {
+        "english": "The Gorilla God’s Go-To Girl",
+        "romaji": "Gorilla no Kami kara Kago sareta Reijou wa Ouritsu Kishidan de Kawaigarareru",
+        "native": null,
+        "userPreferred": "The Gorilla God’s Go-To Girl"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 65,
+      "coverImage": "https://image.tmdb.org/t/p/w342/wsVUjE78BP7v2KayDnlAKbiY3Av.jpg",
+      "url": "https://aniabyss.xyz/anime/the-gorilla-gods-go-to-girl"
+    },
+    {
+      "anilistId": 184574,
+      "slug": "dekin-no-mogura-the-earthbound-mole",
+      "title": {
+        "english": "Dekin no Mogura: The Earthbound Mole",
+        "romaji": "Dekin no Mogura",
+        "native": null,
+        "userPreferred": "Dekin no Mogura: The Earthbound Mole"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 65,
+      "coverImage": "https://image.tmdb.org/t/p/w342/xnEForFiNATvYS4MUwYyFuPyiok.jpg",
+      "url": "https://aniabyss.xyz/anime/dekin-no-mogura-the-earthbound-mole"
+    },
+    {
+      "anilistId": 186333,
+      "slug": "kunon-the-sorcerer-can-see",
+      "title": {
+        "english": "Kunon the Sorcerer Can See",
+        "romaji": "Majutsushi Kunon wa Mieteiru",
+        "native": null,
+        "userPreferred": "Kunon the Sorcerer Can See"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 65,
+      "coverImage": "https://image.tmdb.org/t/p/w342/kGGdMa1fEwMiyyFB1AnUox5cshy.jpg",
+      "url": "https://aniabyss.xyz/anime/kunon-the-sorcerer-can-see"
+    },
+    {
+      "anilistId": 187989,
+      "slug": "scum-of-the-brave",
+      "title": {
+        "english": "Scum of the Brave",
+        "romaji": "Yuusha no Kuzu",
+        "native": null,
+        "userPreferred": "Scum of the Brave"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 65,
+      "coverImage": "https://image.tmdb.org/t/p/w342/kSJv65fW98dUqRD5f0ahLLYoZQN.jpg",
+      "url": "https://aniabyss.xyz/anime/scum-of-the-brave"
+    },
+    {
+      "anilistId": 193968,
+      "slug": "lets-play",
+      "title": {
+        "english": "Let’s Play",
+        "romaji": "Let’s Play: Quest Darake no My Life",
+        "native": null,
+        "userPreferred": "Let’s Play"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 65,
+      "coverImage": "https://image.tmdb.org/t/p/w342/sTZuWf7wV99y13VAYw1fBclgFKu.jpg",
+      "url": "https://aniabyss.xyz/anime/lets-play"
+    },
+    {
+      "anilistId": 197754,
+      "slug": "liar-game",
+      "title": {
+        "english": "LIAR GAME",
+        "romaji": "LIAR GAME",
+        "native": null,
+        "userPreferred": "LIAR GAME"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 26,
+      "status": "FINISHED",
+      "averageScore": 65,
+      "coverImage": "https://image.tmdb.org/t/p/w342/w8yyntTxZlDlZ2TR8kb4C92pmcO.jpg",
+      "url": "https://aniabyss.xyz/anime/liar-game"
+    },
+    {
+      "anilistId": 384,
+      "slug": "gantz",
+      "title": {
+        "english": "Gantz",
+        "romaji": "GANTZ",
+        "native": null,
+        "userPreferred": "Gantz"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 64,
+      "coverImage": "https://image.tmdb.org/t/p/w342/m6SPdr37LCtwWFcjHyn2iR5nHTZ.jpg",
+      "url": "https://aniabyss.xyz/anime/gantz"
+    },
+    {
+      "anilistId": 101915,
+      "slug": "mecha-ude",
+      "title": {
+        "english": "MECHA-UDE",
+        "romaji": "Mecha-ude",
+        "native": "メカウデ",
+        "userPreferred": "MECHA-UDE"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "OVA",
+      "episodes": 1,
+      "status": "FINISHED",
+      "averageScore": 64,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx101915-8jenmbt9QYiR.jpg",
+      "url": "https://aniabyss.xyz/anime/mecha-ude"
+    },
+    {
+      "anilistId": 104115,
+      "slug": "after-school-dice-club",
+      "title": {
+        "english": "After School Dice Club",
+        "romaji": "Houkago Saikoro Club",
+        "native": null,
+        "userPreferred": "After School Dice Club"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 64,
+      "coverImage": "https://image.tmdb.org/t/p/w342/nHVmPRqjGxMi4RNlwgflXA8mvev.jpg",
+      "url": "https://aniabyss.xyz/anime/after-school-dice-club"
+    },
+    {
+      "anilistId": 124410,
+      "slug": "rent-a-girlfriend-season-2",
+      "title": {
+        "english": "Rent-a-Girlfriend Season 2",
+        "romaji": "Kanojo, Okarishimasu 2nd Season",
+        "native": null,
+        "userPreferred": "Rent-a-Girlfriend Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 64,
+      "coverImage": "https://image.tmdb.org/t/p/w342/pqWa932yYNwLAiEV0zZu7OVdMkS.jpg",
+      "url": "https://aniabyss.xyz/anime/rent-a-girlfriend-season-2"
+    },
+    {
+      "anilistId": 142598,
+      "slug": "reign-of-the-seven-spellblades",
+      "title": {
+        "english": "Reign of the Seven Spellblades",
+        "romaji": "Nanatsu no Maken ga Shihai Suru",
+        "native": "七つの魔剣が支配する",
+        "userPreferred": "Reign of the Seven Spellblades"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 15,
+      "status": "FINISHED",
+      "averageScore": 64,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx142598-0jpRK2h0v1hd.jpg",
+      "url": "https://aniabyss.xyz/anime/reign-of-the-seven-spellblades"
+    },
+    {
+      "anilistId": 152184,
+      "slug": "true-beauty",
+      "title": {
+        "english": "True Beauty",
+        "romaji": "Yeosingangnim",
+        "native": null,
+        "userPreferred": "True Beauty"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "ONA",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 64,
+      "coverImage": "https://image.tmdb.org/t/p/w342/9gpc8kIhNEG7r0VTkyI9aVBxdO3.jpg",
+      "url": "https://aniabyss.xyz/anime/true-beauty"
+    },
+    {
+      "anilistId": 165254,
+      "slug": "bucchigiri",
+      "title": {
+        "english": "BUCCHIGIRI?!",
+        "romaji": "BUCCHIGIRI?!",
+        "native": null,
+        "userPreferred": "BUCCHIGIRI?!"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 64,
+      "coverImage": "https://image.tmdb.org/t/p/w342/bhtkmLdMleHtGTq267VqhePgp5S.jpg",
+      "url": "https://aniabyss.xyz/anime/bucchigiri"
+    },
+    {
+      "anilistId": 183133,
+      "slug": "the-unaware-atelier-meister",
+      "title": {
+        "english": "The Unaware Atelier Meister",
+        "romaji": "Kanchigai no Atelier Meister: Eiyuu Party no Moto Zatsuyougakari ga, Jitsu wa Sentou Igai ga SSS Rank Datta to Iu Yoku Aru Hanashi",
+        "native": null,
+        "userPreferred": "The Unaware Atelier Meister"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 64,
+      "coverImage": "https://image.tmdb.org/t/p/w342/OPJ7k6DMm1o3A0kIXysgrqVT5w.jpg",
+      "url": "https://aniabyss.xyz/anime/the-unaware-atelier-meister"
+    },
+    {
+      "anilistId": 192261,
+      "slug": "an-adventurers-daily-grind-at-age-29",
+      "title": {
+        "english": "An Adventurer’s Daily Grind at Age 29",
+        "romaji": "29-sai Dokushin Chuuken Boukensha no Nichijou",
+        "native": null,
+        "userPreferred": "An Adventurer’s Daily Grind at Age 29"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 64,
+      "coverImage": "https://image.tmdb.org/t/p/w342/tx6XZPOJ5UgVzvo8BXb2cNhFBq5.jpg",
+      "url": "https://aniabyss.xyz/anime/an-adventurers-daily-grind-at-age-29"
+    },
+    {
+      "anilistId": 198374,
+      "slug": "a-misanthrope-teaches-a-class-for-demi-humans",
+      "title": {
+        "english": "A Misanthrope Teaches a Class for Demi-Humans",
+        "romaji": "Jingai Kyoushitsu no Ningengirai Kyoushi",
+        "native": null,
+        "userPreferred": "A Misanthrope Teaches a Class for Demi-Humans"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 64,
+      "coverImage": "https://image.tmdb.org/t/p/w342/yOM6DxJblSheZwOeGwAzfIHxnCc.jpg",
+      "url": "https://aniabyss.xyz/anime/a-misanthrope-teaches-a-class-for-demi-humans"
+    },
+    {
+      "anilistId": 58445,
+      "slug": "good-bye-dragon-life",
+      "title": {
+        "english": "Good Bye, Dragon Life",
+        "romaji": "Sayounara Ryuusei, Konnichiwa Jinsei",
+        "native": null,
+        "userPreferred": "Good Bye, Dragon Life"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 63,
+      "coverImage": "https://image.tmdb.org/t/p/w342/n15iwXmYASiAEWUvkfoVKEIoqWq.jpg",
+      "url": "https://aniabyss.xyz/anime/good-bye-dragon-life"
+    },
+    {
+      "anilistId": 99940,
+      "slug": "junji-ito-collection",
+      "title": {
+        "english": "Junji Ito Collection",
+        "romaji": "Itou Junji: Collection",
+        "native": null,
+        "userPreferred": "Junji Ito Collection"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 14,
+      "status": "FINISHED",
+      "averageScore": 63,
+      "coverImage": "https://image.tmdb.org/t/p/w342/umIn2MeNsJAvzb8ztRrv2nhfJ28.jpg",
+      "url": "https://aniabyss.xyz/anime/junji-ito-collection"
+    },
+    {
+      "anilistId": 148116,
+      "slug": "the-iceblade-sorcerer-shall-rule-the-world",
+      "title": {
+        "english": "The Iceblade Sorcerer Shall Rule the World",
+        "romaji": "Hyouken no Majutsushi ga Sekai wo Suberu",
+        "native": null,
+        "userPreferred": "The Iceblade Sorcerer Shall Rule the World"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 63,
+      "coverImage": "https://image.tmdb.org/t/p/w342/u2KOdIKAr7XsZjbi6Ku8POnAcIu.jpg",
+      "url": "https://aniabyss.xyz/anime/the-iceblade-sorcerer-shall-rule-the-world"
+    },
+    {
+      "anilistId": 149326,
+      "slug": "the-maid-i-hired-recently-is-mysterious",
+      "title": {
+        "english": "The Maid I Hired Recently is Mysterious",
+        "romaji": "Saikin Yatotta Maid ga Ayashii",
+        "native": null,
+        "userPreferred": "The Maid I Hired Recently is Mysterious"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 11,
+      "status": "FINISHED",
+      "averageScore": 63,
+      "coverImage": "https://image.tmdb.org/t/p/w342/rShHNMmuKJNIxD2XBoPOLX2OGHT.jpg",
+      "url": "https://aniabyss.xyz/anime/the-maid-i-hired-recently-is-mysterious"
+    },
+    {
+      "anilistId": 153845,
+      "slug": "i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too",
+      "title": {
+        "english": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
+        "romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
+        "native": null,
+        "userPreferred": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 63,
+      "coverImage": "https://image.tmdb.org/t/p/w342/dXrUejdxJFgk6FGoB8V3VQhYsjJ.jpg",
+      "url": "https://aniabyss.xyz/anime/i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too"
+    },
+    {
+      "anilistId": 163077,
+      "slug": "quality-assurance-in-another-world",
+      "title": {
+        "english": "Quality Assurance in Another World",
+        "romaji": "Kono Sekai wa Fukanzen Sugiru",
+        "native": null,
+        "userPreferred": "Quality Assurance in Another World"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 63,
+      "coverImage": "https://image.tmdb.org/t/p/w342/toNVPhr8BpCbJ4LUGdiOGJpcy80.jpg",
+      "url": "https://aniabyss.xyz/anime/quality-assurance-in-another-world"
+    },
+    {
+      "anilistId": 173584,
+      "slug": "the-strongest-magician-in-the-demon-lords-army-was-a-human",
+      "title": {
+        "english": "The Strongest Magician in the Demon Lord's Army was a Human",
+        "romaji": "Maou Gun Saikyou no Majutsushi wa Ningen datta",
+        "native": null,
+        "userPreferred": "The Strongest Magician in the Demon Lord's Army was a Human"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 63,
+      "coverImage": "https://image.tmdb.org/t/p/w342/z0udnWYj8tXjzqYzT6MSBbZ1sMf.jpg",
+      "url": "https://aniabyss.xyz/anime/the-strongest-magician-in-the-demon-lords-army-was-a-human"
+    },
+    {
+      "anilistId": 167419,
+      "slug": "why-does-nobody-remember-me-in-this-world",
+      "title": {
+        "english": "Why Does Nobody Remember Me in This World?",
+        "romaji": "Naze Boku no Sekai wo Daremo Oboeteinai no ka?",
+        "native": null,
+        "userPreferred": "Why Does Nobody Remember Me in This World?"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 62,
+      "coverImage": "https://image.tmdb.org/t/p/w342/u9C9lYBA6dujAaYXjxlgcEqVc1d.jpg",
+      "url": "https://aniabyss.xyz/anime/why-does-nobody-remember-me-in-this-world"
+    },
+    {
+      "anilistId": 181443,
+      "slug": "dark-moon-the-blood-altar",
+      "title": {
+        "english": "DARK MOON: THE BLOOD ALTAR",
+        "romaji": "DARK MOON: Kuro no Tsuki - Tsuki no Saidan",
+        "native": null,
+        "userPreferred": "DARK MOON: THE BLOOD ALTAR"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 62,
+      "coverImage": "https://image.tmdb.org/t/p/w342/fjlIqhx3ar0x4CLdanM2xw7aVUO.jpg",
+      "url": "https://aniabyss.xyz/anime/dark-moon-the-blood-altar"
+    },
+    {
+      "anilistId": 195515,
+      "slug": "there-was-a-cute-girl-in-the-heros-party-so-i-tried-confessing-to-her",
+      "title": {
+        "english": "There was a Cute Girl in the Hero’s Party, so I Tried Confessing to Her",
+        "romaji": "Yuusha Party ni Kawaii Ko ga Ita no de, Kokuhaku Shitemita.",
+        "native": null,
+        "userPreferred": "There was a Cute Girl in the Hero’s Party, so I Tried Confessing to Her"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 62,
+      "coverImage": "https://image.tmdb.org/t/p/w342/lUIuuvxthqaK4euFHTNIsRmdf3s.jpg",
+      "url": "https://aniabyss.xyz/anime/there-was-a-cute-girl-in-the-heros-party-so-i-tried-confessing-to-her"
+    },
+    {
+      "anilistId": 199748,
+      "slug": "i-became-a-legend-after-my-10-year-long-last-stand",
+      "title": {
+        "english": "I Became a Legend After My 10 Year-Long Last Stand",
+        "romaji": "Koko wa Ore ni Makasete Saki ni Ike to Ittekara 10-nen ga Tattara Densetsu ni Natteita.",
+        "native": null,
+        "userPreferred": "I Became a Legend After My 10 Year-Long Last Stand"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "ONA",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 62,
+      "coverImage": "https://image.tmdb.org/t/p/w342/4LaPshxWTFcBhc5ib8xOfYeD9tH.jpg",
+      "url": "https://aniabyss.xyz/anime/i-became-a-legend-after-my-10-year-long-last-stand"
+    },
+    {
+      "anilistId": 100240,
+      "slug": "tokyo-ghoulre",
+      "title": {
+        "english": "Tokyo Ghoul:re",
+        "romaji": "Tokyo Ghoul:re",
+        "native": null,
+        "userPreferred": "Tokyo Ghoul:re"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 24,
+      "status": "FINISHED",
+      "averageScore": 61,
+      "coverImage": "https://image.tmdb.org/t/p/w342/1m4RlC9BTCbyY549TOdVQ5NRPcR.jpg",
+      "url": "https://aniabyss.xyz/anime/tokyo-ghoulre"
+    },
+    {
+      "anilistId": 128712,
+      "slug": "the-detective-is-already-dead",
+      "title": {
+        "english": "The Detective Is Already Dead",
+        "romaji": "Tantei wa mou, Shindeiru.",
+        "native": null,
+        "userPreferred": "The Detective Is Already Dead"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 61,
+      "coverImage": "https://image.tmdb.org/t/p/w342/8gCOlj0bXa2cQnXSl4wRX5tVIA0.jpg",
+      "url": "https://aniabyss.xyz/anime/the-detective-is-already-dead"
+    },
+    {
+      "anilistId": 144176,
+      "slug": "gods-games-we-play",
+      "title": {
+        "english": "Gods' Games We Play",
+        "romaji": "Kami wa Game ni Ueteiru.",
+        "native": null,
+        "userPreferred": "Gods' Games We Play"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 13,
+      "status": "FINISHED",
+      "averageScore": 61,
+      "coverImage": "https://image.tmdb.org/t/p/w342/uXirDcJ3wTkpL4tMxEoIMWndFxM.jpg",
+      "url": "https://aniabyss.xyz/anime/gods-games-we-play"
+    },
+    {
+      "anilistId": 119056,
+      "slug": "she-professed-herself-pupil-of-the-wise-man",
+      "title": {
+        "english": "She Professed Herself Pupil of the Wise Man",
+        "romaji": "Kenja no Deshi wo Nanoru Kenja",
+        "native": null,
+        "userPreferred": "She Professed Herself Pupil of the Wise Man"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 60,
+      "coverImage": "https://image.tmdb.org/t/p/w342/j8QFzP0Jh80hYZtwI6UF8R81Ahw.jpg",
+      "url": "https://aniabyss.xyz/anime/she-professed-herself-pupil-of-the-wise-man"
+    },
+    {
+      "anilistId": 146234,
+      "slug": "my-one-hit-kill-sister",
+      "title": {
+        "english": "My One-Hit Kill Sister",
+        "romaji": "Isekai One Turn Kill Nee-san: Ane Douhan no Isekai Seikatsu Hajimemashita",
+        "native": null,
+        "userPreferred": "My One-Hit Kill Sister"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 60,
+      "coverImage": "https://image.tmdb.org/t/p/w342/hQEgYVrTUxV0yXqLxdwdXIaofGt.jpg",
+      "url": "https://aniabyss.xyz/anime/my-one-hit-kill-sister"
+    },
+    {
+      "anilistId": 170604,
+      "slug": "vampire-dormitory",
+      "title": {
+        "english": "Vampire Dormitory",
+        "romaji": "Vampire Dormitory",
+        "native": null,
+        "userPreferred": "Vampire Dormitory"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 60,
+      "coverImage": "https://image.tmdb.org/t/p/w342/y4HvRKul54BSRFBeY5uaA3354Bz.jpg",
+      "url": "https://aniabyss.xyz/anime/vampire-dormitory"
+    },
+    {
+      "anilistId": 179344,
+      "slug": "rent-a-girlfriend-season-4",
+      "title": {
+        "english": "Rent-a-Girlfriend Season 4",
+        "romaji": "Kanojo, Okarishimasu 4th Season",
+        "native": null,
+        "userPreferred": "Rent-a-Girlfriend Season 4"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "ONA",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 60,
+      "coverImage": "https://image.tmdb.org/t/p/w342/lHt3j91jV7Kh6MuRJ4w8KmK3Xav.jpg",
+      "url": "https://aniabyss.xyz/anime/rent-a-girlfriend-season-4"
+    },
+    {
+      "anilistId": 187663,
+      "slug": "a-gatherers-adventure-in-isekai",
+      "title": {
+        "english": "A Gatherer's Adventure in Isekai",
+        "romaji": "Sozai Saishuka no Isekai Ryokouki",
+        "native": null,
+        "userPreferred": "A Gatherer's Adventure in Isekai"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "ONA",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 60,
+      "coverImage": "https://image.tmdb.org/t/p/w342/AtpIf9wnT6IaHoG31XsdqZEEf80.jpg",
+      "url": "https://aniabyss.xyz/anime/a-gatherers-adventure-in-isekai"
+    },
+    {
+      "anilistId": 157371,
+      "slug": "bye-bye-earth",
+      "title": {
+        "english": "Bye Bye, Earth",
+        "romaji": "Bye Bye, Earth",
+        "native": null,
+        "userPreferred": "Bye Bye, Earth"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 10,
+      "status": "FINISHED",
+      "averageScore": 59,
+      "coverImage": "https://image.tmdb.org/t/p/w342/iuo2jor1Hya3bT1imNxEScgoh5o.jpg",
+      "url": "https://aniabyss.xyz/anime/bye-bye-earth"
+    },
+    {
+      "anilistId": 169935,
+      "slug": "the-strongest-tanks-labyrinth-raids-a-tank-with-a-rare-9999-resistance-skill-got-kicked-from-the-heros-party",
+      "title": {
+        "english": "The Strongest Tank's Labyrinth Raids -A Tank with a Rare 9999 Resistance Skill Got Kicked from the Hero's Party-",
+        "romaji": "Saikyou Tank no Meikyuu Kouryaku: Tairyoku 9999 no Rare Skill-mochi Tank, Yuusha Party wo Tsuihou Sareru",
+        "native": null,
+        "userPreferred": "The Strongest Tank's Labyrinth Raids -A Tank with a Rare 9999 Resistance Skill Got Kicked from the Hero's Party-"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 59,
+      "coverImage": "https://image.tmdb.org/t/p/w342/3Uf8L7wl4dokMukJ855cBLVxQj5.jpg",
+      "url": "https://aniabyss.xyz/anime/the-strongest-tanks-labyrinth-raids-a-tank-with-a-rare-9999-resistance-skill-got-kicked-from-the-heros-party"
+    },
+    {
+      "anilistId": 181078,
+      "slug": "bye-bye-earth-season-2",
+      "title": {
+        "english": "Bye Bye, Earth Season 2",
+        "romaji": "Bye Bye, Earth Season 2",
+        "native": null,
+        "userPreferred": "Bye Bye, Earth Season 2"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 10,
+      "status": "FINISHED",
+      "averageScore": 59,
+      "coverImage": "https://image.tmdb.org/t/p/w342/c784TzE68UHNYQEMcHnxHQc4EsS.jpg",
+      "url": "https://aniabyss.xyz/anime/bye-bye-earth-season-2"
+    },
+    {
+      "anilistId": 212799,
+      "slug": "the-seven-knights-of-the-marronnier-kingdom",
+      "title": {
+        "english": "The Seven Knights of the Marronnier Kingdom",
+        "romaji": "Marronnier Oukoku no Shichinin no Kishi",
+        "native": null,
+        "userPreferred": "The Seven Knights of the Marronnier Kingdom"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese",
+      "format": "TV",
+      "episodes": 20,
+      "status": "RELEASING",
+      "averageScore": 59,
+      "coverImage": "https://image.tmdb.org/t/p/w342/rYB2YdEaZKL08Bi91uZfZnCq8vv.jpg",
+      "url": "https://aniabyss.xyz/anime/the-seven-knights-of-the-marronnier-kingdom"
+    },
+    {
+      "anilistId": 43682,
+      "slug": "koneko-no-byouki",
+      "title": {
+        "english": "Koneko no Byouki",
+        "romaji": "Koneko no Byouki",
+        "native": "こねこの病気",
+        "userPreferred": "Koneko no Byouki"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi,Japanese,English",
+      "format": "TV",
+      "episodes": 1,
+      "status": "FINISHED",
+      "averageScore": 55,
+      "coverImage": "https://cdn.myanimelist.net/images/anime/1612/109943.jpg",
+      "url": "https://aniabyss.xyz/anime/koneko-no-byouki"
+    },
+    {
+      "anilistId": 207254,
+      "slug": "thunder-3",
+      "title": {
+        "english": "Thunder 3",
+        "romaji": "Thunder 3",
+        "native": null,
+        "userPreferred": "Thunder 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 52,
+      "coverImage": "https://image.tmdb.org/t/p/w342/sAWjEgblLSXWHMKJCKC0UYjK5AN.jpg",
+      "url": "https://aniabyss.xyz/anime/thunder-3"
+    },
+    {
+      "anilistId": 153800,
+      "slug": "one-punch-man-season-3",
+      "title": {
+        "english": "One-Punch Man Season 3",
+        "romaji": "One Punch Man 3",
+        "native": null,
+        "userPreferred": "One-Punch Man Season 3"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Hindi, Japanese",
+      "format": "TV",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 50,
+      "coverImage": "https://image.tmdb.org/t/p/w342/5OXorpOxMpGksF93iWNQjUJDk1c.jpg",
+      "url": "https://aniabyss.xyz/anime/one-punch-man-season-3"
+    },
+    {
+      "anilistId": 213457,
+      "slug": "fool-night",
+      "title": {
+        "english": "Fool Night",
+        "romaji": "Fool Night",
+        "native": "フールナイト",
+        "userPreferred": "Fool Night"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "ONA",
+      "episodes": 12,
+      "status": "FINISHED",
+      "averageScore": 37,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg",
+      "url": "https://aniabyss.xyz/anime/fool-night"
+    },
+    {
+      "anilistId": 203275,
+      "slug": "devils-crest",
+      "title": {
+        "english": "Devils' Crest",
+        "romaji": "Demons' Crest",
+        "native": "デモンズ・クレスト",
+        "userPreferred": "Devils' Crest"
+      },
+      "dubType": "Hindi Dubbed",
+      "audioLanguages": "Japanese, Hindi",
+      "format": "TV",
+      "episodes": 12,
+      "status": "RELEASING",
+      "averageScore": 34,
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
+      "url": "https://aniabyss.xyz/anime/devils-crest"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+name = "aniabyss-hindi"
+main = "src/index.js"
+compatibility_date = "2026-10-05"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+CACHE_ENABLED = "true"
+PROXY_ALLOWED_HOSTS = "aniabyss.xyz,*.aniabyss.xyz,dl.aniabyss.xyz,files.aniabyss.xyz,*.anilist.co"
