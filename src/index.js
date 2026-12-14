@@ -157,13 +157,28 @@ function normalizeAniabyss(rawRes) {
   const streams = [];
   if (Array.isArray(rawRes?.streams)) {
     for (const s of rawRes.streams) {
-      if (s?.url) streams.push({ ...s });
+      if (!s?.url) continue;
+      const isHls = s.type === 'hls' || s.url.includes('.m3u8');
+      const isEmbed = s.type === 'embed';
+      // Direct MKV/MP4 files are served to HTML5 <video> (type:'mp4') so Chromium/Android
+      // solo playback and Watch2Gather native sync work cleanly; container format stays in s.format.
+      const type = isHls ? 'hls' : isEmbed ? 'embed' : 'mp4';
+      streams.push({ ...s, type, format: s.format || (isHls ? 'HLS' : 'MKV') });
     }
   }
   if (!streams.length) return null;
+  const subtitles = Array.isArray(rawRes.subtitles)
+    ? rawRes.subtitles
+        .filter(s => s?.url || s?.file)
+        .map(s => {
+          const label = s.label || s.lang || 'English';
+          const srclang = s.srclang || (/hindi/i.test(label) ? 'hi' : /english/i.test(label) ? 'en' : 'und');
+          return { ...s, label, lang: label, srclang, url: s.url || s.file };
+        })
+    : [];
   return {
     streams,
-    subtitles: Array.isArray(rawRes.subtitles) ? rawRes.subtitles : [],
+    subtitles,
     intro: { start: 0, end: 0 },
     outro: { start: 0, end: 0 },
   };
@@ -191,8 +206,8 @@ function playbackProviders(anilistId, ep, fast = false) {
 app.get('/api/watch/:anilistId/:lang/:ep', async (c) => {
   const { anilistId, lang, ep } = c.req.param();
   const normalizedLang = lang.toLowerCase();
-  if (!['dub', 'hindi', 'hi'].includes(normalizedLang)) {
-    return json(c, { error: 'Only Hindi dubbing is supported on aniabyss-hindi', anilistId, episode: ep, audio: normalizedLang }, 404);
+  if (!['sub', 'dub', 'hindi', 'hi'].includes(normalizedLang)) {
+    return json(c, { error: 'Unsupported audio parameter', anilistId, episode: ep, audio: normalizedLang }, 404);
   }
 
   const origin = new URL(c.req.url).origin;
@@ -200,6 +215,7 @@ app.get('/api/watch/:anilistId/:lang/:ep', async (c) => {
   const fast = c.req.query('fast') === 'true';
   c.header('Cache-Control', 'no-store');
   c.header('X-Playback-Mode', mode === 'embed' ? 'embed' : 'native');
+  c.header('X-Audio-Language', 'hindi');
 
   for (const provider of playbackProviders(anilistId, ep, fast)) {
     try {
@@ -245,7 +261,9 @@ app.get('/api/subtitles', async c => {
   try {
     const targetUrl = c.req.query('url');
     const explicitRef = c.req.query('referer');
-    const candidateRefs = explicitRef ? [explicitRef] : [undefined, 'https://dl.aniabyss.xyz/', 'https://aniabyss.xyz/'];
+    let targetRef;
+    try { targetRef = `${new URL(targetUrl).origin}/`; } catch {}
+    const candidateRefs = explicitRef ? [explicitRef] : [undefined, 'https://dl.aniabyss.xyz/', 'https://aniabyss.xyz/', ...(targetRef ? [targetRef] : [])];
     let response = null;
     for (const ref of candidateRefs) {
       const headers = { Accept: '*/*', 'User-Agent': 'Mozilla/5.0' };

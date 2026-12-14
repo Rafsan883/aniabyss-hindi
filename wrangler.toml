@@ -5,4 +5,6 @@ compatibility_flags = ["nodejs_compat"]
 
 [vars]
 CACHE_ENABLED = "true"
-PROXY_ALLOWED_HOSTS = "aniabyss.xyz,*.aniabyss.xyz,dl.aniabyss.xyz,files.aniabyss.xyz,*.anilist.co"
+# Leave empty so redirected media CDNs work across cold Cloudflare isolates;
+# media-proxy.js still blocks private/local IPs and non-media MIME payloads.
+PROXY_ALLOWED_HOSTS = ""

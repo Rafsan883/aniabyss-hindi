@@ -8,6 +8,8 @@ import {
   titleContradictsHindi,
   qualityRank,
 } from '../src/core/scraper.js';
+import { validateMediaURL } from '../src/core/media-proxy.js';
+import app from '../src/index.js';
 
 function wrapRsc(payload) {
   return `<script>self.__next_f.push([1,${JSON.stringify(payload)}])</script>`;
@@ -111,4 +113,18 @@ test('extractWatchPageVideo and titleContradictsHindi validate watch page media 
   assert.equal(titleContradictsHindi('[AniAbyss] Show [Ep 01] [English] [1080p].mkv'), true);
   assert.ok(qualityRank('4K UHD') > qualityRank('1080p FHD'));
   assert.ok(qualityRank('1080p FHD') > qualityRank('720p HD'));
+});
+
+test('validateMediaURL blocks private addresses even when PROXY_ALLOWED_HOSTS is empty and allows public CDNs', () => {
+  assert.throws(() => validateMediaURL('http://127.0.0.1/video.mp4', ''), /Only public HTTP/);
+  assert.throws(() => validateMediaURL('http://192.168.1.5/video.mp4', ''), /Only public HTTP/);
+  assert.equal(validateMediaURL('https://dl.aniabyss.xyz/stream/abc', '').hostname, 'dl.aniabyss.xyz');
+});
+
+test('/api/proxy rejects private network URLs with 400 and supports CORS', async () => {
+  const res = await app.fetch(new Request('http://localhost/api/proxy?url=http://127.0.0.1/test.mkv'), {
+    PROXY_ALLOWED_HOSTS: '',
+  });
+  assert.equal(res.status, 400);
+  assert.equal(res.headers.get('access-control-allow-origin'), '*');
 });
